@@ -139,7 +139,7 @@ Leave a marker for every one of these. **Do not model these objects.**
 - Sightline notes.
 - A table listing every marker with X, Z and facing.
 
-> **STOP after Phase 1.** Send the plan and wait for approval before modelling anything.
+> **Phase 1 done: keep going.** Check the plan against this section, write what you checked and any gaps into `plan/AUDIT.md`, commit and push, then go straight on to Phase 2. **Do not stop or wait for approval.** The owner checks back only when every phase is finished.
 
 ---
 
@@ -181,7 +181,7 @@ For each asset:
 - the triangle count;
 - the file list.
 
-> **STOP after Phase 2.** Wait for approval before writing the builder.
+> **Phase 2 done: keep going.** Check every render against sections 4 and 7, fix whatever fails, commit and push, then go straight on to Phase 3. **Do not stop or wait for approval.**
 
 ---
 
@@ -201,7 +201,7 @@ Write **`VillageBuilder.luau`**. It assumes your FBX models are imported into `S
    - The sea beyond the boundary: terrain `Water`, unreachable.
    - Give the terrain helper functions clear names and comments.
 3. **Placement**
-   - Place every model at the coordinates from the approved plan, seated **on** the ground.
+   - Place every model at the coordinates from your Phase 1 plan, seated **on** the ground.
    - Raycast down to the terrain and set the model base about 0.05 studs into the surface.
    - **Lift, never carve:** never carve terrain to fit a building. If a corner floats, raise the terrain or add a footing.
    - Report any model whose base ends up more than 0.3 studs off the ground.
@@ -280,7 +280,7 @@ Write **`VillageBuilder.luau`**. It assumes your FBX models are imported into `S
 - Red is for evil only: the cracks near altars.
 - No blood, bones, gore, corpses, human figures, faces or dead animals.
 - **Don't copy DBD map layouts or buildings, or any film's real locations.** Take inspiration and make it ours.
-- **Don't skip the approval stops.**
+- **Don't stop between phases to wait for approval.** Work through Phase 1, Phase 2 and Phase 3 one after another. The owner checks back when everything is done.
 
 ---
 
@@ -293,9 +293,9 @@ Village/
   blender/             .blend source files + the Python scripts you used
   fbx/                 one FBX per asset (+ _COL proxies)
   textures/            PBR maps, 1024 px max (512 px Roblox exports)
-  renders/             approval renders per asset + 6 in-map concept shots at night
+  renders/             review renders per asset + 6 in-map concept shots at night
   VillageBuilder.luau   the builder script
 ```
 
 ### Quality bar
-Before each stop, audit your own work against this brief and list anything you could not meet, with the reason. Be honest about gaps. The owner checks every render for floating, clipping and illogical structure.
+At the end of each phase, audit your own work against this brief and list anything you could not meet, with the reason. Be honest about gaps. The owner checks every render for floating, clipping and illogical structure.
