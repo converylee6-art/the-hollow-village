@@ -143,7 +143,7 @@ Tile balance: 6 strong, 7 medium, 3 weak, 2 dead zones + the harbour bed = 18 ar
 - OK   Pallet P7 gap measured 7.0 (declared 7) between T1W_lane_5_1 and T1W_lane_5_0
 - OK   Pallet P8 gap measured 7.0 (declared 7) between T1E_lane_1_1 and T1E_lane_1_0
 - OK   Pallet P9 gap measured 7.0 (declared 7) between Boat_Crabber and QuayN_4_0
-- OK   Pallet P10 gap measured 7.4 (declared 8) between Lifeboat_N_0 and Lifeboat_W_1
+- OK   Pallet P10 gap measured 7.4 (declared 7) between Lifeboat_N_0 and Lifeboat_W_1
 - OK   Pallet P11 gap measured 6.9 (declared 7) between NetLoft1_S_1 and NetLoft1_W_0
 - OK   Pallet P12 gap measured 7.0 (declared 7) between HRock_B and HRock_A
 - OK   Pallet P13 gap measured 7.0 (declared 7) between C_T2_W2_S_1 and C_T2_W2_S_0
@@ -207,7 +207,7 @@ Tile balance: 6 strong, 7 medium, 3 weak, 2 dead zones + the harbour bed = 18 ar
 | 30 | Pallet | -81 | -28 | 0 | (0.0, -1.0) | GapWidth=7 | P7 T1 west yard gateway |
 | 31 | Pallet | 63 | -28 | 0 | (0.0, -1.0) | GapWidth=7 | P8 T1 east yard gateway |
 | 32 | Pallet | -35 | 86.5 | 90 | (1.0, -0.0) | GapWidth=7 | P9 beached crabber against the quay wall |
-| 33 | Pallet | 88.8 | 107 | 270 | (-1.0, 0.0) | GapWidth=8 | P10 lifeboat station: north bay door |
+| 33 | Pallet | 88.8 | 107 | 270 | (-1.0, 0.0) | GapWidth=7 | P10 lifeboat station: north bay door |
 | 34 | Pallet | -81 | 71.2 | 0 | (0.0, -1.0) | GapWidth=7 | P11 net loft 1: loft door |
 | 35 | Pallet | 146 | 135.5 | 90 | (1.0, -0.0) | GapWidth=7 | P12 headland: rock to rock |
 | 36 | Pallet | -71 | -120.8 | 0 | (0.0, -1.0) | GapWidth=7 | P13 T2 cottage door on the upper lane |

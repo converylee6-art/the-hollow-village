@@ -1,21 +1,21 @@
 {
  "Stone_Wall10_Door": {
   "name": "Stone_Wall10_Door",
-  "tris": 5152,
+  "tris": 2208,
   "parts": {
-   "Body_stone_wet": 324,
-   "Body_stone": 324,
-   "Body_ashlar": 216,
-   "Body_plaster": 432,
-   "Body_iron": 596,
-   "Window_wood_paint": 756,
+   "Body_stone_wet": 132,
+   "Body_stone": 132,
+   "Body_ashlar": 88,
+   "Body_plaster": 176,
+   "Body_iron": 276,
+   "Window_wood_paint": 308,
    "Window_glass": 12,
-   "Window_ashlar": 216,
+   "Window_ashlar": 88,
    "Body_trim": 60,
-   "Door_wood": 324,
-   "Door_ashlar": 108,
-   "Door_ashlar_dark": 216,
-   "Door_wood_wood_dark_iron": 1568
+   "Door_wood": 132,
+   "Door_ashlar": 44,
+   "Door_ashlar_dark": 88,
+   "Door_wood_wood_dark_iron": 672
   },
   "size": [
    10.0,
@@ -24,7 +24,7 @@
   ],
   "lo": [
    -5.0,
-   -3.843,
+   -3.842,
    -1.5
   ],
   "hi": [
@@ -49,16 +49,16 @@
  },
  "Stone_Wall10_Plain": {
   "name": "Stone_Wall10_Plain",
-  "tris": 2504,
+  "tris": 1096,
   "parts": {
-   "Body_stone_wet": 108,
-   "Body_stone": 108,
-   "Body_ashlar": 216,
-   "Body_plaster": 432,
-   "Body_iron": 596,
-   "Window_wood_paint": 756,
+   "Body_stone_wet": 44,
+   "Body_stone": 44,
+   "Body_ashlar": 88,
+   "Body_plaster": 176,
+   "Body_iron": 276,
+   "Window_wood_paint": 308,
    "Window_glass": 12,
-   "Window_ashlar": 216,
+   "Window_ashlar": 88,
    "Body_trim": 60
   },
   "size": [
@@ -92,18 +92,18 @@
  },
  "Stone_Wall10_Window": {
   "name": "Stone_Wall10_Window",
-  "tris": 4764,
+  "tris": 2012,
   "parts": {
-   "Body_stone_wet": 108,
-   "Body_stone": 432,
-   "Body_ashlar": 216,
-   "Body_plaster": 432,
+   "Body_stone_wet": 44,
+   "Body_stone": 176,
+   "Body_ashlar": 88,
+   "Body_plaster": 176,
    "Body_iron": 28,
-   "Window_wood_paint": 1512,
+   "Window_wood_paint": 616,
    "Window_glass": 24,
-   "Window_ashlar": 432,
+   "Window_ashlar": 176,
    "Body_trim": 12,
-   "Window_wood_paint_wood_dark_iron": 1568
+   "Window_wood_paint_wood_dark_iron": 672
   },
   "size": [
    10.0,
@@ -137,20 +137,20 @@
  },
  "Stone_Wall10_Vault": {
   "name": "Stone_Wall10_Vault",
-  "tris": 4644,
+  "tris": 1956,
   "parts": {
-   "Body_stone_wet": 324,
-   "Body_stone": 324,
-   "Body_ashlar": 216,
-   "Body_plaster": 432,
+   "Body_stone_wet": 132,
+   "Body_stone": 132,
+   "Body_ashlar": 88,
+   "Body_plaster": 176,
    "Body_iron": 28,
-   "Window_wood_paint": 756,
+   "Window_wood_paint": 308,
    "Window_glass": 12,
-   "Window_ashlar": 432,
+   "Window_ashlar": 176,
    "Body_trim": 12,
-   "Window_wood": 432,
-   "Window_wood_paint_wood_dark_iron": 1568,
-   "Window_ashlar_dark": 108
+   "Window_wood": 176,
+   "Window_wood_paint_wood_dark_iron": 672,
+   "Window_ashlar_dark": 44
   },
   "size": [
    10.0,
@@ -184,20 +184,20 @@
  },
  "Stone_Wall10_Bay": {
   "name": "Stone_Wall10_Bay",
-  "tris": 4428,
+  "tris": 1868,
   "parts": {
-   "Body_stone_wet": 324,
-   "Body_stone": 324,
-   "Body_ashlar": 216,
-   "Body_plaster": 432,
+   "Body_stone_wet": 132,
+   "Body_stone": 132,
+   "Body_ashlar": 88,
+   "Body_plaster": 176,
    "Body_iron": 28,
-   "Window_wood_paint": 756,
+   "Window_wood_paint": 308,
    "Window_glass": 12,
-   "Window_ashlar": 216,
+   "Window_ashlar": 88,
    "Body_trim": 12,
-   "Door_wood_dark": 432,
-   "Door_wood_wood_dark_iron": 1568,
-   "Door_iron": 108
+   "Door_wood_dark": 176,
+   "Door_wood_wood_dark_iron": 672,
+   "Door_iron": 44
   },
   "size": [
    10.0,
@@ -231,11 +231,11 @@
  },
  "Stone_Corner": {
   "name": "Stone_Corner",
-  "tris": 2160,
+  "tris": 880,
   "parts": {
-   "Body_stone_wet": 108,
-   "Body_ashlar": 1944,
-   "Body_ashlar_dark": 108
+   "Body_stone_wet": 44,
+   "Body_ashlar": 792,
+   "Body_ashlar_dark": 44
   },
   "size": [
    2.7,
@@ -268,28 +268,28 @@
  },
  "Stone_Gable20": {
   "name": "Stone_Gable20",
-  "tris": 1208,
+  "tris": 504,
   "parts": {
    "Body_stone": 8,
-   "Window_wood_paint": 756,
+   "Window_wood_paint": 308,
    "Window_glass": 12,
-   "Window_ashlar": 108,
-   "Body_ashlar": 324
+   "Window_ashlar": 44,
+   "Body_ashlar": 132
   },
   "size": [
-   20.24,
+   20.21,
    2.0,
-   7.48
+   7.46
   ],
   "lo": [
-   -10.12,
+   -10.106,
    -1.2,
    -0.2
   ],
   "hi": [
-   10.12,
+   10.106,
    0.8,
-   7.275
+   7.261
   ],
   "fbx": "fbx/Stone_Gable20.fbx",
   "renders": [
@@ -307,10 +307,10 @@
  },
  "Stone_Roof20_Slate": {
   "name": "Stone_Roof20_Slate",
-  "tris": 2108,
+  "tris": 892,
   "parts": {
-   "Body_slate": 324,
-   "Body_wood_dark": 1728,
+   "Body_slate": 132,
+   "Body_wood_dark": 704,
    "Body_iron": 56
   },
   "size": [
@@ -344,10 +344,10 @@
  },
  "Stone_Roof20_Pantile": {
   "name": "Stone_Roof20_Pantile",
-  "tris": 2108,
+  "tris": 892,
   "parts": {
-   "Body_pantile": 324,
-   "Body_wood_dark": 1728,
+   "Body_pantile": 132,
+   "Body_wood_dark": 704,
    "Body_iron": 56
   },
   "size": [
@@ -381,12 +381,12 @@
  },
  "Stone_Chimney": {
   "name": "Stone_Chimney",
-  "tris": 1008,
+  "tris": 496,
   "parts": {
-   "Body_stone_wet": 216,
-   "Body_stone": 324,
-   "Body_ashlar": 216,
-   "Body_ashlar_dark": 108,
+   "Body_stone_wet": 88,
+   "Body_stone": 132,
+   "Body_ashlar": 88,
+   "Body_ashlar_dark": 44,
    "Body_pantile": 144
   },
   "size": [
@@ -421,16 +421,16 @@
  },
  "Stone_Porch": {
   "name": "Stone_Porch",
-  "tris": 1432,
+  "tris": 600,
   "parts": {
-   "Body_ashlar_dark": 108,
-   "Body_stone": 216,
-   "Body_stone_wet": 216,
-   "Body_ashlar": 216,
-   "Body_wood_dark": 324,
-   "Body_slate": 108,
-   "Body_iron": 136,
-   "Body_glass_lit": 108
+   "Body_ashlar_dark": 44,
+   "Body_stone": 88,
+   "Body_stone_wet": 88,
+   "Body_ashlar": 88,
+   "Body_wood_dark": 132,
+   "Body_slate": 44,
+   "Body_iron": 72,
+   "Body_glass_lit": 44
   },
   "size": [
    10.8,
@@ -444,8 +444,8 @@
   ],
   "hi": [
    5.4,
-   -0.009,
-   12.849
+   -0.011,
+   12.847
   ],
   "fbx": "fbx/Stone_Porch.fbx",
   "renders": [
@@ -458,17 +458,17 @@
   "notes": "stone post porch with slate lean-to, step and an unlit lantern; origin at the door centre on the outer face",
   "warnings": [
    "base not at z=0 (lo.z=-0.15)",
-   "footprint not centred (cx=0.00, cy=-2.05)"
+   "footprint not centred (cx=0.00, cy=-2.06)"
   ],
   "render_seconds": 133.3
  },
  "Hall_Roof40": {
   "name": "Hall_Roof40",
-  "tris": 2728,
+  "tris": 1192,
   "parts": {
-   "Body_slate": 324,
-   "Body_wood_dark": 2132,
-   "Body_iron": 272
+   "Body_slate": 132,
+   "Body_wood_dark": 916,
+   "Body_iron": 144
   },
   "size": [
    10.04,
@@ -501,11 +501,11 @@
  },
  "Hall_RoofEnd40": {
   "name": "Hall_RoofEnd40",
-  "tris": 2748,
+  "tris": 1212,
   "parts": {
-   "Body_slate": 324,
-   "Body_wood_dark": 2132,
-   "Body_iron": 272,
+   "Body_slate": 132,
+   "Body_wood_dark": 916,
+   "Body_iron": 144,
    "Body_stone": 8,
    "Body_glass": 12
   },
@@ -540,27 +540,27 @@
  },
  "Hall_ClockGable": {
   "name": "Hall_ClockGable",
-  "tris": 1252,
+  "tris": 740,
   "parts": {
    "Body_stone": 16,
-   "Body_ashlar": 524,
+   "Body_ashlar": 268,
    "Body_clock_face": 124,
    "Body_brass": 124,
-   "Body_iron": 132,
-   "Body_slate": 332
+   "Body_iron": 68,
+   "Body_slate": 140
   },
   "size": [
-   11.02,
+   10.98,
    17.25,
    14.8
   ],
   "lo": [
-   -5.508,
+   -5.49,
    -1.45,
    -0.4
   ],
   "hi": [
-   5.508,
+   5.49,
    15.8,
    14.4
   ],
@@ -581,27 +581,27 @@
  },
  "Hall_Stall": {
   "name": "Hall_Stall",
-  "tris": 2436,
+  "tris": 1092,
   "parts": {
-   "Body_wood_dark": 540,
-   "Body_ashlar_dark": 432,
-   "Body_wood": 1296,
+   "Body_wood_dark": 220,
+   "Body_ashlar_dark": 176,
+   "Body_wood": 528,
    "Body_iron": 84,
    "Body_brass": 84
   },
   "size": [
    8.4,
-   8.39,
+   8.38,
    8.1
   ],
   "lo": [
    -4.2,
-   -4.193,
+   -4.192,
    0.0
   ],
   "hi": [
    4.2,
-   4.193,
+   4.192,
    8.1
   ],
   "fbx": "fbx/Hall_Stall.fbx",
@@ -618,10 +618,10 @@
  },
  "Wood_Partition10": {
   "name": "Wood_Partition10",
-  "tris": 768,
+  "tris": 320,
   "parts": {
-   "Body_wood": 108,
-   "Body_wood_dark": 648,
+   "Body_wood": 44,
+   "Body_wood_dark": 264,
    "Body_glass": 12
   },
   "size": [
@@ -653,14 +653,14 @@
  },
  "Shed_Wall10_Plain": {
   "name": "Shed_Wall10_Plain",
-  "tris": 2208,
+  "tris": 928,
   "parts": {
-   "Body_stone_wet": 108,
-   "Body_tar": 108,
-   "Body_wood_dark": 432,
-   "Window_wood_dark": 1296,
+   "Body_stone_wet": 44,
+   "Body_tar": 44,
+   "Body_wood_dark": 176,
+   "Window_wood_dark": 528,
    "Window_glass": 24,
-   "Body_iron": 216,
+   "Body_iron": 88,
    "Body_trim": 24
   },
   "size": [
@@ -694,16 +694,16 @@
  },
  "Shed_Wall10_Door": {
   "name": "Shed_Wall10_Door",
-  "tris": 3644,
+  "tris": 1532,
   "parts": {
-   "Body_stone_wet": 324,
-   "Body_tar": 324,
-   "Body_wood_dark": 648,
-   "Body_iron": 216,
+   "Body_stone_wet": 132,
+   "Body_tar": 132,
+   "Body_wood_dark": 264,
+   "Body_iron": 88,
    "Body_trim": 24,
-   "Door_wood_dark": 432,
-   "Door_tar_wood_dark_iron": 1568,
-   "Door_stone_wet": 108
+   "Door_wood_dark": 176,
+   "Door_tar_wood_dark_iron": 672,
+   "Door_stone_wet": 44
   },
   "size": [
    13.0,
@@ -737,10 +737,10 @@
  },
  "Shed_Roof20": {
   "name": "Shed_Roof20",
-  "tris": 2120,
+  "tris": 968,
   "parts": {
-   "Body_tarfelt": 216,
-   "Body_wood_dark": 1848,
+   "Body_tarfelt": 88,
+   "Body_wood_dark": 824,
    "Body_iron": 56
   },
   "size": [
@@ -774,30 +774,30 @@
  },
  "Shed_Gable20": {
   "name": "Shed_Gable20",
-  "tris": 2532,
+  "tris": 1124,
   "parts": {
    "Body_tar": 8,
-   "Door_wood_dark": 432,
+   "Door_wood_dark": 176,
    "Body_glass": 12,
-   "Door_tar_wood_dark_iron": 1568,
-   "Body_wood_dark": 432,
+   "Door_tar_wood_dark_iron": 672,
+   "Body_wood_dark": 176,
    "Body_iron": 68,
    "Body_trim": 12
   },
   "size": [
-   20.68,
+   20.67,
    3.72,
-   6.45
+   6.44
   ],
   "lo": [
-   -10.339,
+   -10.334,
    -3.22,
    -0.2
   ],
   "hi": [
-   10.339,
+   10.334,
    0.5,
-   6.249
+   6.243
   ],
   "fbx": "fbx/Shed_Gable20.fbx",
   "renders": [
@@ -816,22 +816,22 @@
  },
  "Trawler_Stern": {
   "name": "Trawler_Stern",
-  "tris": 7306,
+  "tris": 3850,
   "parts": {
    "Body_boat_black_boat_red": 438,
-   "Body_wood": 300,
-   "Body_boat_red": 2700,
-   "Body_wood_dark": 2736,
-   "Body_boat_black": 216,
-   "Body_iron": 580,
+   "Body_wood": 236,
+   "Body_boat_red": 1100,
+   "Body_wood_dark": 1328,
+   "Body_boat_black": 88,
+   "Body_iron": 388,
    "Body_trim": 216,
    "Body_net": 12,
-   "Body_boat_white": 108
+   "Body_boat_white": 44
   },
   "size": [
    25.29,
    18.45,
-   22.16
+   22.15
   ],
   "lo": [
    -12.86,
@@ -841,7 +841,7 @@
   "hi": [
    12.428,
    7.239,
-   22.146
+   22.139
   ],
   "fbx": "fbx/Trawler_Stern.fbx",
   "renders": [
@@ -859,23 +859,23 @@
  },
  "Trawler_Mid": {
   "name": "Trawler_Mid",
-  "tris": 4856,
+  "tris": 2680,
   "parts": {
    "Body_boat_black_boat_red": 332,
-   "Body_wood_dark": 2060,
+   "Body_wood_dark": 1228,
    "Body_wood": 128,
-   "Body_boat_red": 2160,
-   "Body_iron": 164,
+   "Body_boat_red": 880,
+   "Body_iron": 100,
    "Body_trim": 12
   },
   "size": [
    20.06,
-   16.97,
+   16.96,
    21.76
   ],
   "lo": [
    -10.025,
-   -9.732,
+   -9.725,
    -0.013
   ],
   "hi": [
@@ -893,24 +893,24 @@
   "collision": "Trawler_Mid_COL - two cheek boxes + a deck slab above the passage; passage 7 wide, 10+ high",
   "notes": "midship section: the breach. Two hull cheeks with exposed frames and floor timbers either side of a 7-wide walk-through passage; the deck bridges it 10 (low side) to 16 (high side) studs up",
   "warnings": [
-   "footprint not centred (cx=0.00, cy=-1.25)"
+   "footprint not centred (cx=0.00, cy=-1.24)"
   ],
   "render_seconds": 124.2
  },
  "Trawler_Bow": {
   "name": "Trawler_Bow",
-  "tris": 7180,
+  "tris": 3916,
   "parts": {
    "Body_boat_black_boat_red": 400,
    "Body_wood": 180,
-   "Body_boat_red": 2428,
-   "Body_wood_dark": 2232,
-   "Body_iron": 232,
-   "Body_boat_white": 216,
-   "Body_boat_black": 376,
+   "Body_boat_red": 1020,
+   "Body_wood_dark": 1336,
+   "Body_iron": 168,
+   "Body_boat_white": 88,
+   "Body_boat_black": 184,
    "Window_glass": 96,
-   "Window_wood_dark": 864,
-   "Body_wood_paint": 108,
+   "Window_wood_dark": 352,
+   "Body_wood_paint": 44,
    "Body_trim": 48
   },
   "size": [
@@ -944,10 +944,10 @@
  },
  "Rope_Mooring": {
   "name": "Rope_Mooring",
-  "tris": 1356,
+  "tris": 780,
   "parts": {
    "Body_trim": 384,
-   "Body_iron": 972
+   "Body_iron": 396
   },
   "size": [
    0.7,
@@ -981,14 +981,14 @@
  },
  "Quay_Wall10": {
   "name": "Quay_Wall10",
-  "tris": 1644,
+  "tris": 876,
   "parts": {
-   "Body_stone_wet": 216,
-   "Body_ashlar": 648,
-   "Body_ashlar_dark": 108,
-   "Body_iron": 420,
+   "Body_stone_wet": 88,
+   "Body_ashlar": 264,
+   "Body_ashlar_dark": 44,
+   "Body_iron": 356,
    "Body_trim": 36,
-   "Body_wood_dark": 216
+   "Body_wood_dark": 88
   },
   "size": [
    10.0,
@@ -1021,12 +1021,12 @@
  },
  "Quay_Pier": {
   "name": "Quay_Pier",
-  "tris": 1428,
+  "tris": 788,
   "parts": {
-   "Body_stone_wet": 120,
-   "Body_ashlar": 216,
-   "Body_ashlar_dark": 108,
-   "Body_iron": 948,
+   "Body_stone_wet": 56,
+   "Body_ashlar": 88,
+   "Body_ashlar_dark": 44,
+   "Body_iron": 564,
    "Body_trim": 36
   },
   "size": [
@@ -1060,11 +1060,11 @@
  },
  "Harbour_Steps": {
   "name": "Harbour_Steps",
-  "tris": 4328,
+  "tris": 2024,
   "parts": {
-   "Body_ashlar": 1944,
-   "Body_ashlar_dark": 1728,
-   "Body_stone_wet": 216,
+   "Body_ashlar": 792,
+   "Body_ashlar_dark": 704,
+   "Body_stone_wet": 88,
    "Body_iron": 440
   },
   "size": [
@@ -1096,12 +1096,12 @@
  },
  "Harbour_Slipway": {
   "name": "Harbour_Slipway",
-  "tris": 1872,
+  "tris": 912,
   "parts": {
-   "Body_ashlar_dark": 108,
+   "Body_ashlar_dark": 44,
    "Body_stone_wet": 228,
-   "Body_wood_dark": 1296,
-   "Body_ashlar": 216,
+   "Body_wood_dark": 528,
+   "Body_ashlar": 88,
    "Body_iron": 24
   },
   "size": [
@@ -1135,12 +1135,12 @@
  },
  "Wall_Garden10": {
   "name": "Wall_Garden10",
-  "tris": 1728,
+  "tris": 704,
   "parts": {
-   "Body_stone_wet": 216,
-   "Body_stone": 108,
-   "Body_ashlar": 1080,
-   "Body_ashlar_dark": 324
+   "Body_stone_wet": 88,
+   "Body_stone": 44,
+   "Body_ashlar": 440,
+   "Body_ashlar_dark": 132
   },
   "size": [
    10.0,
@@ -1173,12 +1173,12 @@
  },
  "Wall_Garden10_Gate": {
   "name": "Wall_Garden10_Gate",
-  "tris": 2076,
+  "tris": 924,
   "parts": {
-   "Body_stone": 216,
-   "Body_stone_wet": 216,
-   "Body_ashlar": 432,
-   "Body_iron": 1212
+   "Body_stone": 88,
+   "Body_stone_wet": 88,
+   "Body_ashlar": 176,
+   "Body_iron": 572
   },
   "size": [
    10.4,
@@ -1212,13 +1212,13 @@
  },
  "Wall_Yard10": {
   "name": "Wall_Yard10",
-  "tris": 804,
+  "tris": 356,
   "parts": {
-   "Body_stone_wet": 216,
-   "Body_stone": 108,
-   "Body_ashlar": 108,
-   "Body_ashlar_dark": 108,
-   "Body_iron": 216,
+   "Body_stone_wet": 88,
+   "Body_stone": 44,
+   "Body_ashlar": 44,
+   "Body_ashlar_dark": 44,
+   "Body_iron": 88,
    "Body_trim": 24,
    "Body_glass": 24
   },
@@ -1253,9 +1253,9 @@
  },
  "Lane_LampPost": {
   "name": "Lane_LampPost",
-  "tris": 400,
+  "tris": 336,
   "parts": {
-   "Body_iron": 376,
+   "Body_iron": 312,
    "Body_glass": 12,
    "Body_trim": 12
   },
@@ -1362,7 +1362,7 @@
  },
  "Lighthouse": {
   "name": "Lighthouse",
-  "tris": 2920,
+  "tris": 2728,
   "parts": {
    "Body_rock": 480,
    "Body_stone_wet": 92,
@@ -1370,9 +1370,9 @@
    "Body_plaster": 184,
    "Body_stone": 260,
    "Window_glass": 48,
-   "Door_wood_dark": 108,
-   "Door_wood": 108,
-   "Door_stone_wet": 108,
+   "Door_wood_dark": 44,
+   "Door_wood": 44,
+   "Door_stone_wet": 44,
    "Body_iron": 848,
    "Body_glass": 76,
    "Body_lamp_lit": 44,
@@ -1410,16 +1410,16 @@
  },
  "Lookout": {
   "name": "Lookout",
-  "tris": 4208,
+  "tris": 1776,
   "parts": {
-   "Body_stone_wet": 108,
-   "Body_stone": 108,
-   "Body_ashlar": 648,
+   "Body_stone_wet": 44,
+   "Body_stone": 44,
+   "Body_ashlar": 264,
    "Body_glass": 60,
-   "Door_wood_dark": 756,
-   "Door_wood": 108,
-   "Door_stone_wet": 108,
-   "Body_wood_dark": 2268,
+   "Door_wood_dark": 308,
+   "Door_wood": 44,
+   "Door_stone_wet": 44,
+   "Body_wood_dark": 924,
    "Body_slate": 12,
    "Body_iron": 20,
    "Body_canvas": 12
@@ -1522,27 +1522,27 @@
  },
  "Boat_Dory": {
   "name": "Boat_Dory",
-  "tris": 4060,
+  "tris": 2076,
   "parts": {
    "Body_boat_green_wood": 656,
-   "Body_wood": 448,
-   "Body_wood_dark": 2808,
-   "Body_iron": 148
+   "Body_wood": 192,
+   "Body_wood_dark": 1144,
+   "Body_iron": 84
   },
   "size": [
    11.34,
    4.18,
-   4.01
+   4.0
   ],
   "lo": [
-   -5.51,
-   -2.639,
+   -5.508,
+   -2.638,
    0.0
   ],
   "hi": [
-   5.833,
-   1.539,
-   4.009
+   5.83,
+   1.538,
+   4.005
   ],
   "fbx": "fbx/Boat_Dory.fbx",
   "renders": [
@@ -1558,32 +1558,32 @@
  },
  "Boat_Skiff": {
   "name": "Boat_Skiff",
-  "tris": 2144,
+  "tris": 1312,
   "parts": {
    "Body_boat_blue_wood": 716,
-   "Body_boat_blue": 108,
-   "Body_wood": 432,
-   "Body_wood_dark": 216,
-   "Body_boat_white": 216,
-   "Body_boat_black": 216,
-   "Body_iron": 116,
-   "Body_boat_red": 108,
+   "Body_boat_blue": 44,
+   "Body_wood": 176,
+   "Body_wood_dark": 88,
+   "Body_boat_white": 88,
+   "Body_boat_black": 88,
+   "Body_iron": 52,
+   "Body_boat_red": 44,
    "Body_trim": 16
   },
   "size": [
-   18.76,
+   18.74,
    4.67,
    5.04
   ],
   "lo": [
-   -9.1,
+   -9.082,
    -2.337,
    0.0
   ],
   "hi": [
    9.662,
    2.337,
-   5.039
+   5.037
   ],
   "fbx": "fbx/Boat_Skiff.fbx",
   "renders": [
@@ -1599,14 +1599,14 @@
  },
  "Boat_Crabber": {
   "name": "Boat_Crabber",
-  "tris": 3472,
+  "tris": 2128,
   "parts": {
    "Body_boat_blue_wood": 896,
-   "Body_boat_blue": 108,
-   "Body_wood_dark": 1864,
-   "Body_wood": 108,
-   "Body_boat_white": 108,
-   "Body_boat_red": 108,
+   "Body_boat_blue": 44,
+   "Body_wood_dark": 776,
+   "Body_wood": 44,
+   "Body_boat_white": 44,
+   "Body_boat_red": 44,
    "Window_glass": 48,
    "Body_boat_black": 36,
    "Body_iron": 144,
@@ -1614,18 +1614,18 @@
   },
   "size": [
    22.05,
-   8.07,
-   7.77
+   8.06,
+   7.76
   ],
   "lo": [
    -11.05,
-   -4.036,
+   -4.032,
    0.0
   ],
   "hi": [
    11.0,
-   4.036,
-   7.772
+   4.032,
+   7.761
   ],
   "fbx": "fbx/Boat_Crabber.fbx",
   "renders": [
@@ -1641,15 +1641,15 @@
  },
  "Lifeboat": {
   "name": "Lifeboat",
-  "tris": 4576,
+  "tris": 3232,
   "parts": {
    "Body_boat_blue_wood": 896,
-   "Body_boat_orange": 756,
-   "Body_wood_dark": 540,
-   "Body_boat_blue": 108,
+   "Body_boat_orange": 308,
+   "Body_wood_dark": 220,
+   "Body_boat_blue": 44,
    "Window_glass": 60,
-   "Body_iron": 2000,
-   "Body_boat_black": 216
+   "Body_iron": 1616,
+   "Body_boat_black": 88
   },
   "size": [
    33.55,

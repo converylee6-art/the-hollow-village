@@ -13,6 +13,12 @@ from hollow_lib import _obj_from_bm, _link
 import village_mats
 from village_mats import *
 from mathutils import Vector
+import hollow_lib as _hl
+
+def box(*a, **k):
+    """hollow_lib.box with single-segment bevels (half the triangles; the scene total matters on phones)"""
+    k.setdefault('segments', 1)
+    return _hl.box(*a, **k)
 
 T = 1.6            # wall thickness
 H_GROUND = 13.0    # ground storey (clear ~12 + floor)

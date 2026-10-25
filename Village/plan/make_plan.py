@@ -420,7 +420,7 @@ for x, z, f, g, n in [
     (-81, -28, 0, 7, "P7 T1 west yard gateway"),
     (63, -28, 0, 7, "P8 T1 east yard gateway"),
     (-35, 86.5, 90, 7, "P9 beached crabber against the quay wall"),
-    (88.8, 107, 270, 8, "P10 lifeboat station: north bay door"),
+    (88.8, 107, 270, 7, "P10 lifeboat station: north bay door"),
     (-81, 71.2, 0, 7, "P11 net loft 1: loft door"),
     (146, 135.5, 90, 7, "P12 headland: rock to rock"),
     (-71, -120.8, 0, 7, "P13 T2 cottage door on the upper lane"),

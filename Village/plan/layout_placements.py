@@ -180,13 +180,13 @@ def build_fog():
 # ---------------------------------------------------------------- hill, sky, boundary
 def build_boundary():
     # wooded hill: two deliberate rows beyond the playable edge, staggered, seated on the boundary banks
-    for row, (z, step, off) in enumerate(((-199.0, 16.0, 0.0), (-213.0, 20.0, 8.0))):
+    for row, (z, step, off) in enumerate(((-199.0, 26.0, 0.0), (-213.0, 34.0, 12.0))):
         x = -228.0 + off
         k = 0
         while x < 228:
             put("Tree_Bent", x, z, (k * 137) % 360, tag="Tree"); x += step; k += 1
     for side, sx in (("W", -1), ("E", 1)):
-        for row, (xx, step, off) in enumerate(((199.0, 22.0, 0.0), (213.0, 26.0, 10.0))):
+        for row, (xx, step, off) in enumerate(((199.0, 36.0, 0.0), (213.0, 44.0, 14.0))):
             z = -190.0 + off
             k = 0
             while z < 60:

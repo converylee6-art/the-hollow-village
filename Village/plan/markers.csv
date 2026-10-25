@@ -31,7 +31,7 @@ Pallet,-41,71.2,0,"fwd=0.0,0,-1.0;GapWidth=7;note=P6 chandlery: shop door onto t
 Pallet,-81,-28,0,"fwd=0.0,0,-1.0;GapWidth=7;note=P7 T1 west yard gateway"
 Pallet,63,-28,0,"fwd=0.0,0,-1.0;GapWidth=7;note=P8 T1 east yard gateway"
 Pallet,-35,86.5,90,"fwd=1.0,0,-0.0;GapWidth=7;note=P9 beached crabber against the quay wall"
-Pallet,88.8,107,270,"fwd=-1.0,0,0.0;GapWidth=8;note=P10 lifeboat station: north bay door"
+Pallet,88.8,107,270,"fwd=-1.0,0,0.0;GapWidth=7;note=P10 lifeboat station: north bay door"
 Pallet,-81,71.2,0,"fwd=0.0,0,-1.0;GapWidth=7;note=P11 net loft 1: loft door"
 Pallet,146,135.5,90,"fwd=1.0,0,-0.0;GapWidth=7;note=P12 headland: rock to rock"
 Pallet,-71,-120.8,0,"fwd=0.0,0,-1.0;GapWidth=7;note=P13 T2 cottage door on the upper lane"

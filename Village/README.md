@@ -50,6 +50,8 @@ Procedural and tileable (`blender/make_textures.py`), PBR (colour, normal OpenGL
 | decal_leak_purple, decal_veins_red | subtle deep-violet leaks by obelisks, dark red veins by 4 altars (A1, A5, A9, A14) |
 | sky_cloud, hill_ring, headland_ring, surf | boundary cards (alpha) |
 
+The alpha-card and sign / crate textures (weed, grass, gorse, net, anchor sign, fish crate) were generated for set dressing that was cut (see `../DONE.md`) and are unused by the 44 delivered assets.
+
 Emissive parts (lamp glass, lantern core) use plain colours; the builder adds the lights.
 
 ## Named parts

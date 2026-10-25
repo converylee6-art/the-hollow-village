@@ -10,7 +10,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "plan"))
 from village_lib import *
-from village_lib import _obj_from_bm, _link, _world, _light, _camera
+from village_lib import _obj_from_bm, _link
+from hollow_lib import _world, _light, _camera
 import layout_placements as LP
 import make_plan as plan
 import hollow_terrain as HT
@@ -132,16 +133,16 @@ def assemble():
             bl.append(_light(l["name"], 'POINT', (x, -z, y), watts, col, shadow_soft=0.8))
     # world: near-black cloud sky + a thin sea fog
     w = bpy.data.worlds.get("World") or bpy.data.worlds.new("World"); sc.world = w; w.use_nodes = True
-    nt = w.node_tree; bg = nt.nodes["Background"]; bg.inputs[0].default_value = (0.005, 0.007, 0.011, 1); bg.inputs[1].default_value = 1.0
+    nt = w.node_tree; bg = nt.nodes["Background"]; bg.inputs[0].default_value = (0.02, 0.028, 0.04, 1); bg.inputs[1].default_value = 1.0
     vol = nt.nodes.new("ShaderNodeVolumeScatter"); vol.inputs["Density"].default_value = 0.0035; vol.inputs["Anisotropy"].default_value = 0.5
     vol.inputs["Color"].default_value = (0.42, 0.5, 0.56, 1)
     nt.links.new(vol.outputs[0], nt.nodes["World Output"].inputs["Volume"])
-    amb = _light("cloud_ambient", 'AREA', (0, 0, 260), 140000, (0.45, 0.52, 0.62), size=520, target=(0, 0, 0)); amb.data.shadow_soft_size = 200
-    sc.cycles.samples = 48; sc.cycles.use_denoising = True
+    amb = _light("cloud_ambient", 'AREA', (0, 0, 260), 700000, (0.45, 0.52, 0.62), size=520, target=(0, 0, 0)); amb.data.shadow_soft_size = 200
+    sc.cycles.samples = int(os.environ.get("CSAMPLES", 32)); sc.cycles.use_denoising = True
     sc.render.resolution_x, sc.render.resolution_y = 1280, 720
     if os.environ.get('QUICK') == '1':
         sc.cycles.samples = 8; sc.render.resolution_x, sc.render.resolution_y = 640, 360
-    sc.view_settings.look = 'AgX - Base Contrast'
+    sc.view_settings.look = 'AgX - Base Contrast'; sc.view_settings.exposure = 1.2
     for o in bpy.data.objects:
         if o.type == 'MESH' and o.name in ("Terrain", "Sea", "ChannelWater"): o.hide_render = False
     # instances were created from hidden templates: unhide the instances
@@ -153,12 +154,12 @@ def assemble():
 def B(x, z, h=0.0): return (x, -z, hz(x, z) + h)
 
 SHOTS = [
-    ("quay_and_market_hall", B(-34, 79, 6.5), B(46, 62, 9), 52),
-    ("trawler_breach", B(-30, 88, 4.5), B(-8, 109, 6), 58),
+    ("quay_and_market_hall", B(-8, 101, 10), B(48, 46, 14), 70),
+    ("trawler_breach", B(-62, 93, 9), B(-6, 108, 10), 60),
     ("main_street_climb", B(-9, 77, 6), B(-9, -40, 10), 50),
-    ("the_anchor_yard", B(26, -28, 5), B(10, -52, 6), 54),
-    ("boat_sheds_and_net_lofts", B(-96, 80, 6), B(-132, 112, 6), 56),
-    ("lifeboat_station_and_beam", B(70, 94, 7), B(110, 132, 14), 58),
+    ("the_anchor_yard", B(62, -30, 6), B(30, -50, 8), 60),
+    ("boat_sheds_and_net_lofts", B(-88, 72, 12), B(-125, 100, 8), 62),
+    ("lifeboat_station_and_beam", B(56, 90, 10), B(120, 125, 16), 62),
     ("birdseye", (0, 330, 330), (0, -20, 0), 62),
 ]
 
@@ -168,10 +169,12 @@ def render_shots(ids=None):
         if ids and i not in ids: continue
         cam = _camera(f"cam{i}", loc, tgt, fov); sc.camera = cam
         if nm == "birdseye":
+            for o in bpy.data.objects:
+                if o.name.startswith("LighthouseBeam"): o.hide_render = True      # the beam lamp is a point source seen end-on from above
             for n in sc.world.node_tree.nodes:
                 if n.type == 'VOLUME_SCATTER': n.inputs["Density"].default_value = 0.0006
             sc.render.resolution_x, sc.render.resolution_y = 1280, 1100
-            sc.view_settings.exposure = 0.8
+            sc.view_settings.exposure = 1.8
         sc.render.filepath = str(RENDERS / f"concept_{i}_{nm}.png")
         t = time.time(); bpy.ops.render.render(write_still=True)
         print(f"[concept {i} {nm}] {time.time() - t:.0f}s")
