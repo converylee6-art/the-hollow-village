@@ -34,8 +34,8 @@ for d in (FBX, RENDERS, SCENES): d.mkdir(parents=True, exist_ok=True)
 MANIFEST = RENDERS / "manifest.json"
 
 RENDER_SIZE = (800, 600)
-SAMPLES = 32
-CLAY_SAMPLES = 24
+SAMPLES = int(os.environ.get('SAMPLES', 32))
+CLAY_SAMPLES = int(os.environ.get('CLAY_SAMPLES', 24))
 
 # =============================================================================
 # scene

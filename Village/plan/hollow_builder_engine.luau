@@ -253,6 +253,20 @@ local function buildTerrain()
 			H[i][k], TOP[i][k], LAND[i][k] = sample(x, z)
 		end
 	end
+	-- terrain Water: columns inside a T.Water polygon whose ground is below Surface are filled up to Surface
+	local WL = {}
+	for i = 1, nx do
+		WL[i] = {}
+		for k = 1, nz do
+			local x = rmin.X + (i - 0.5) * res
+			local z = rmin.Z + (k - 0.5) * res
+			for _, w in ipairs(T.Water or {}) do
+				if H[i][k] < w.Surface - 0.05 and inPoly(x, z, w.Poly) then
+					WL[i][k] = math.max(WL[i][k] or -math.huge, w.Surface)
+				end
+			end
+		end
+	end
 	-- write in slabs of 32 columns along Z to keep memory small
 	local slab = 32
 	for k0 = 1, nz, slab do
@@ -271,7 +285,11 @@ local function buildTerrain()
 					local slope = math.sqrt(hx * hx + hz * hz) / (2 * res)
 					local occ = math.clamp((h - y0) / res, 0, 1)
 					local mat = Enum.Material.Air
-					if occ > 0 then
+					local wl = WL[i][k]
+					if occ <= 0 and wl and y0 < wl then
+						mat = Enum.Material.Water
+						occ = math.clamp((wl - y0) / res, 0, 1)
+					elseif occ > 0 then
 						if h - y0 <= res then
 							mat = TOP[i][k]
 							if LAND[i][k] and slope > T.SteepSlope then
@@ -291,14 +309,14 @@ local function buildTerrain()
 		terrain:WriteVoxels(Region3.new(smin, smax), res, mats, occs)
 	end
 	-- water cut below the surface (leads, ponds, harbour)
-	for _, w in ipairs(T.WaterCuts) do
+	for _, w in ipairs(T.WaterCuts or {}) do
 		local cf = CFrame.new(w.X, (w.Top + w.Surface) / 2, w.Z) * CFrame.Angles(0, math.rad(w.Yaw or 0), 0)
 		terrain:FillBlock(cf, Vector3.new(w.W, w.Top - w.Surface, w.D), Enum.Material.Air)
 		local wcf = CFrame.new(w.X, (w.Surface + w.Bottom) / 2, w.Z) * CFrame.Angles(0, math.rad(w.Yaw or 0), 0)
 		terrain:FillBlock(wcf, Vector3.new(w.W, w.Surface - w.Bottom, w.D), Enum.Material.Water)
 	end
 	-- thin wind-direction streaks / patches on top of the surface
-	for _, s in ipairs(T.Streaks) do
+	for _, s in ipairs(T.Streaks or {}) do
 		local y = sample(s.X, s.Z)
 		local cf = CFrame.new(s.X, y + s.Thick / 2, s.Z) * CFrame.Angles(0, math.rad(s.Yaw), 0)
 		terrain:FillBlock(cf, Vector3.new(s.L, s.Thick, s.W), s.Material)
@@ -316,6 +334,20 @@ local function buildTerrain()
 		p.Transparency = 1
 		p.Size = Vector3.new(w[3], CONFIG.BoundaryWallHeight, w[4])
 		p.CFrame = CFrame.new(w[1], T.BaseY + CONFIG.BoundaryWallHeight / 2 - 4, w[2])
+		p.Parent = folders.Boundary
+	end
+	-- invisible barriers (cliff edges, the channel kerb, the sea): centre X, Z, size W x D, height H, optional base Y0 and Yaw
+	for _, b in ipairs(T.Barriers or {}) do
+		local p = Instance.new("Part")
+		p.Name = b.Name or "Barrier"
+		p.Anchored = true
+		p.CanCollide = true
+		p.CanTouch = false
+		p.CanQuery = false
+		p.CastShadow = false
+		p.Transparency = 1
+		p.Size = Vector3.new(b.W, b.H, b.D)
+		p.CFrame = CFrame.new(b.X, (b.Y0 or -6) + b.H / 2, b.Z) * CFrame.Angles(0, math.rad(b.Yaw or 0), 0)
 		p.Parent = folders.Boundary
 	end
 	note("terrain written in %.1f s (%d x %d x %d voxels)", os.clock() - t0, nx, ny, nz)
@@ -680,6 +712,14 @@ do
 			shadowCount += 1
 		end
 		L2.Parent = holder
+		if li.sw then
+			-- slow sweep: the holder yaws +-Arc degrees about Center (compass degrees) every Period seconds, tilted down by Tilt (drop per run)
+			holder:SetAttribute("SweepCenter", li.sw.center)
+			holder:SetAttribute("SweepArc", li.sw.arc)
+			holder:SetAttribute("SweepPeriod", li.sw.period)
+			holder:SetAttribute("SweepTilt", li.sw.tilt)
+			CollectionService:AddTag(holder, CONFIG.MapName .. "_Sweep")
+		end
 		if li.fl then
 			holder:SetAttribute("Flicker", li.fl)
 			holder:SetAttribute("BaseBrightness", L2.Brightness)
@@ -725,6 +765,23 @@ while true do
 end
 ]]
 	s.Parent = folders.Lights
+	local sw = Instance.new("Script")
+	sw.Name = "Sweep"
+	sw.Source = [[
+local CS = game:GetService("CollectionService")
+local TAG = "]] .. CONFIG.MapName .. [[_Sweep"
+local t = 0
+while true do
+	local dt = task.wait(0.05)
+	t += dt
+	for _, h in ipairs(CS:GetTagged(TAG)) do
+		local f = math.rad(h:GetAttribute("SweepCenter") + h:GetAttribute("SweepArc") * math.sin(t * 2 * math.pi / h:GetAttribute("SweepPeriod")))
+		local p = h.Position
+		h.CFrame = CFrame.lookAt(p, p + Vector3.new(math.sin(f), -h:GetAttribute("SweepTilt"), -math.cos(f)))
+	end
+end
+]]
+	sw.Parent = folders.Lights
 end
 
 --------------------------------------------------------------------------------------------
@@ -733,20 +790,23 @@ end
 local particleBudget = 0
 do
 	local W = CONFIG.Weather
-	local function emitter(parent, rate, life, speed, size, accel, spread)
+	local function emitter(parent, rate, life, speed, size, accel, spread, o)
+		o = o or {}
 		local e = Instance.new("ParticleEmitter")
-		e.Texture = W.Texture
+		e.Texture = o.tex or W.Texture
 		e.Rate = rate
 		e.Lifetime = NumberRange.new(life * 0.8, life)
 		e.Speed = NumberRange.new(speed * 0.7, speed)
 		e.SpreadAngle = Vector2.new(spread, spread)
-		e.Size = NumberSequence.new({ NumberSequenceKeypoint.new(0, size), NumberSequenceKeypoint.new(1, size * 0.6) })
-		e.Transparency = NumberSequence.new({ NumberSequenceKeypoint.new(0, 1), NumberSequenceKeypoint.new(0.15, W.Transparency), NumberSequenceKeypoint.new(0.85, W.Transparency), NumberSequenceKeypoint.new(1, 1) })
-		e.Color = ColorSequence.new(W.Color)
+		e.Size = NumberSequence.new({ NumberSequenceKeypoint.new(0, size), NumberSequenceKeypoint.new(1, size * (o.grow or 0.6)) })
+		local tr = o.tr or W.Transparency
+		e.Transparency = NumberSequence.new({ NumberSequenceKeypoint.new(0, 1), NumberSequenceKeypoint.new(0.2, tr), NumberSequenceKeypoint.new(0.8, tr), NumberSequenceKeypoint.new(1, 1) })
+		e.Color = ColorSequence.new(o.col or W.Color)
 		e.LightEmission = 0
 		e.LightInfluence = 1
 		e.Acceleration = accel
-		e.Drag = 0.6
+		e.Drag = o.drag or 0.6
+		e.RotSpeed = NumberRange.new(-(o.rot or 0), o.rot or 0)
 		e.EmissionDirection = Enum.NormalId.Bottom
 		e.Parent = parent
 		particleBudget += rate * life
@@ -791,7 +851,14 @@ end)
 		p.Size = Vector3.new(g.size[1], g.size[2], g.size[3])
 		local y = groundY(g.x, g.z) + g.y
 		p.CFrame = CFrame.new(g.x, y, g.z)
-		local e = emitter(p, W.GustRate, W.GustLifetime, W.GustSpeed, W.FlakeSize * 1.2, W.Wind * 2, 25)
+		local e
+		if g.r then
+			-- per-emitter settings (fog banks, harbour-mouth spray): r rate, lt lifetime, sp speed, sz size, tr transparency, col colour, acc acceleration
+			local c = g.col and Color3.fromRGB(g.col[1], g.col[2], g.col[3]) or nil
+			e = emitter(p, g.r, g.lt, g.sp, g.sz, g.acc or W.Wind, g.spread or 25, { tr = g.tr, col = c, grow = g.grow, drag = g.drag, rot = g.rot })
+		else
+			e = emitter(p, W.GustRate, W.GustLifetime, W.GustSpeed, W.FlakeSize * 1.2, W.Wind * 2, 25)
+		end
 		e.EmissionDirection = Enum.NormalId.Front
 		p.CFrame = CFrame.lookAt(p.Position, p.Position + Vector3.new(W.Wind.X, 0, W.Wind.Z))
 		p.Parent = folders.Weather

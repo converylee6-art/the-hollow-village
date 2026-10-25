@@ -1,0 +1,1747 @@
+{
+ "Stone_Wall10_Door": {
+  "name": "Stone_Wall10_Door",
+  "tris": 5152,
+  "parts": {
+   "Body_stone_wet": 324,
+   "Body_stone": 324,
+   "Body_ashlar": 216,
+   "Body_plaster": 432,
+   "Body_iron": 596,
+   "Window_wood_paint": 756,
+   "Window_glass": 12,
+   "Window_ashlar": 216,
+   "Body_trim": 60,
+   "Door_wood": 324,
+   "Door_ashlar": 108,
+   "Door_ashlar_dark": 216,
+   "Door_wood_wood_dark_iron": 1568
+  },
+  "size": [
+   10.0,
+   4.64,
+   23.7
+  ],
+  "lo": [
+   -5.0,
+   -3.843,
+   -1.5
+  ],
+  "hi": [
+   5.0,
+   0.8,
+   22.2
+  ],
+  "fbx": "fbx/Stone_Wall10_Door.fbx",
+  "renders": [
+   "renders/Stone_Wall10_Door_front.png",
+   "renders/Stone_Wall10_Door_back.png",
+   "renders/Stone_Wall10_Door_top.png",
+   "renders/Stone_Wall10_Door_clay.png"
+  ],
+  "collision": "Stone_Wall10_Door_COL - solid wall box; door/bay variants keep the opening free",
+  "notes": "two-storey stone/render wall module, door",
+  "warnings": [
+   "base not at z=0 (lo.z=-1.50)",
+   "footprint not centred (cx=0.00, cy=-1.52)"
+  ],
+  "render_seconds": 129.2
+ },
+ "Stone_Wall10_Plain": {
+  "name": "Stone_Wall10_Plain",
+  "tris": 2504,
+  "parts": {
+   "Body_stone_wet": 108,
+   "Body_stone": 108,
+   "Body_ashlar": 216,
+   "Body_plaster": 432,
+   "Body_iron": 596,
+   "Window_wood_paint": 756,
+   "Window_glass": 12,
+   "Window_ashlar": 216,
+   "Body_trim": 60
+  },
+  "size": [
+   10.0,
+   2.75,
+   23.7
+  ],
+  "lo": [
+   -5.0,
+   -1.95,
+   -1.5
+  ],
+  "hi": [
+   5.0,
+   0.8,
+   22.2
+  ],
+  "fbx": "fbx/Stone_Wall10_Plain.fbx",
+  "renders": [
+   "renders/Stone_Wall10_Plain_front.png",
+   "renders/Stone_Wall10_Plain_back.png",
+   "renders/Stone_Wall10_Plain_top.png",
+   "renders/Stone_Wall10_Plain_clay.png"
+  ],
+  "collision": "Stone_Wall10_Plain_COL - solid wall box; door/bay variants keep the opening free",
+  "notes": "two-storey stone/render wall module, plain",
+  "warnings": [
+   "base not at z=0 (lo.z=-1.50)"
+  ],
+  "render_seconds": 121.5
+ },
+ "Stone_Wall10_Window": {
+  "name": "Stone_Wall10_Window",
+  "tris": 4764,
+  "parts": {
+   "Body_stone_wet": 108,
+   "Body_stone": 432,
+   "Body_ashlar": 216,
+   "Body_plaster": 432,
+   "Body_iron": 28,
+   "Window_wood_paint": 1512,
+   "Window_glass": 24,
+   "Window_ashlar": 432,
+   "Body_trim": 12,
+   "Window_wood_paint_wood_dark_iron": 1568
+  },
+  "size": [
+   10.0,
+   3.63,
+   23.5
+  ],
+  "lo": [
+   -5.0,
+   -2.834,
+   -1.5
+  ],
+  "hi": [
+   5.0,
+   0.8,
+   22.0
+  ],
+  "fbx": "fbx/Stone_Wall10_Window.fbx",
+  "renders": [
+   "renders/Stone_Wall10_Window_front.png",
+   "renders/Stone_Wall10_Window_back.png",
+   "renders/Stone_Wall10_Window_top.png",
+   "renders/Stone_Wall10_Window_clay.png"
+  ],
+  "collision": "Stone_Wall10_Window_COL - solid wall box; door/bay variants keep the opening free",
+  "notes": "two-storey stone/render wall module, window",
+  "warnings": [
+   "base not at z=0 (lo.z=-1.50)",
+   "footprint not centred (cx=0.00, cy=-1.02)"
+  ],
+  "render_seconds": 123.6
+ },
+ "Stone_Wall10_Vault": {
+  "name": "Stone_Wall10_Vault",
+  "tris": 4644,
+  "parts": {
+   "Body_stone_wet": 324,
+   "Body_stone": 324,
+   "Body_ashlar": 216,
+   "Body_plaster": 432,
+   "Body_iron": 28,
+   "Window_wood_paint": 756,
+   "Window_glass": 12,
+   "Window_ashlar": 432,
+   "Body_trim": 12,
+   "Window_wood": 432,
+   "Window_wood_paint_wood_dark_iron": 1568,
+   "Window_ashlar_dark": 108
+  },
+  "size": [
+   10.0,
+   5.25,
+   23.5
+  ],
+  "lo": [
+   -5.0,
+   -3.801,
+   -1.5
+  ],
+  "hi": [
+   5.0,
+   1.45,
+   22.0
+  ],
+  "fbx": "fbx/Stone_Wall10_Vault.fbx",
+  "renders": [
+   "renders/Stone_Wall10_Vault_front.png",
+   "renders/Stone_Wall10_Vault_back.png",
+   "renders/Stone_Wall10_Vault_top.png",
+   "renders/Stone_Wall10_Vault_clay.png"
+  ],
+  "collision": "Stone_Wall10_Vault_COL - solid wall box; door/bay variants keep the opening free",
+  "notes": "two-storey stone/render wall module, vault",
+  "warnings": [
+   "base not at z=0 (lo.z=-1.50)",
+   "footprint not centred (cx=0.00, cy=-1.18)"
+  ],
+  "render_seconds": 126.6
+ },
+ "Stone_Wall10_Bay": {
+  "name": "Stone_Wall10_Bay",
+  "tris": 4428,
+  "parts": {
+   "Body_stone_wet": 324,
+   "Body_stone": 324,
+   "Body_ashlar": 216,
+   "Body_plaster": 432,
+   "Body_iron": 28,
+   "Window_wood_paint": 756,
+   "Window_glass": 12,
+   "Window_ashlar": 216,
+   "Body_trim": 12,
+   "Door_wood_dark": 432,
+   "Door_wood_wood_dark_iron": 1568,
+   "Door_iron": 108
+  },
+  "size": [
+   10.0,
+   5.3,
+   23.5
+  ],
+  "lo": [
+   -5.0,
+   -4.5,
+   -1.5
+  ],
+  "hi": [
+   5.0,
+   0.8,
+   22.0
+  ],
+  "fbx": "fbx/Stone_Wall10_Bay.fbx",
+  "renders": [
+   "renders/Stone_Wall10_Bay_front.png",
+   "renders/Stone_Wall10_Bay_back.png",
+   "renders/Stone_Wall10_Bay_top.png",
+   "renders/Stone_Wall10_Bay_clay.png"
+  ],
+  "collision": "Stone_Wall10_Bay_COL - solid wall box; door/bay variants keep the opening free",
+  "notes": "two-storey stone/render wall module, bay",
+  "warnings": [
+   "base not at z=0 (lo.z=-1.50)",
+   "footprint not centred (cx=0.00, cy=-1.85)"
+  ],
+  "render_seconds": 130.8
+ },
+ "Stone_Corner": {
+  "name": "Stone_Corner",
+  "tris": 2160,
+  "parts": {
+   "Body_stone_wet": 108,
+   "Body_ashlar": 1944,
+   "Body_ashlar_dark": 108
+  },
+  "size": [
+   2.7,
+   2.7,
+   23.8
+  ],
+  "lo": [
+   -1.35,
+   -1.35,
+   -1.5
+  ],
+  "hi": [
+   1.35,
+   1.35,
+   22.3
+  ],
+  "fbx": "fbx/Stone_Corner.fbx",
+  "renders": [
+   "renders/Stone_Corner_front.png",
+   "renders/Stone_Corner_back.png",
+   "renders/Stone_Corner_top.png",
+   "renders/Stone_Corner_clay.png"
+  ],
+  "collision": "Stone_Corner_COL - one box",
+  "notes": "quoined corner post covering the wall-end overlap; base = wet plinth",
+  "warnings": [
+   "base not at z=0 (lo.z=-1.50)"
+  ],
+  "render_seconds": 90.4
+ },
+ "Stone_Gable20": {
+  "name": "Stone_Gable20",
+  "tris": 1208,
+  "parts": {
+   "Body_stone": 8,
+   "Window_wood_paint": 756,
+   "Window_glass": 12,
+   "Window_ashlar": 108,
+   "Body_ashlar": 324
+  },
+  "size": [
+   20.24,
+   2.0,
+   7.48
+  ],
+  "lo": [
+   -10.12,
+   -1.2,
+   -0.2
+  ],
+  "hi": [
+   10.12,
+   0.8,
+   7.275
+  ],
+  "fbx": "fbx/Stone_Gable20.fbx",
+  "renders": [
+   "renders/Stone_Gable20_front.png",
+   "renders/Stone_Gable20_back.png",
+   "renders/Stone_Gable20_top.png",
+   "renders/Stone_Gable20_clay.png"
+  ],
+  "collision": "Stone_Gable20_COL - two boxes",
+  "notes": "gable infill triangle with attic window and verge copings",
+  "warnings": [
+   "base not at z=0 (lo.z=-0.20)"
+  ],
+  "render_seconds": 134.2
+ },
+ "Stone_Roof20_Slate": {
+  "name": "Stone_Roof20_Slate",
+  "tris": 2108,
+  "parts": {
+   "Body_slate": 324,
+   "Body_wood_dark": 1728,
+   "Body_iron": 56
+  },
+  "size": [
+   10.04,
+   24.0,
+   9.95
+  ],
+  "lo": [
+   -5.02,
+   -12.0,
+   -1.9
+  ],
+  "hi": [
+   5.02,
+   12.0,
+   8.051
+  ],
+  "fbx": "fbx/Stone_Roof20_Slate.fbx",
+  "renders": [
+   "renders/Stone_Roof20_Slate_front.png",
+   "renders/Stone_Roof20_Slate_back.png",
+   "renders/Stone_Roof20_Slate_top.png",
+   "renders/Stone_Roof20_Slate_clay.png"
+  ],
+  "collision": "Stone_Roof20_Slate_COL - decor only (no collision needed above 22 studs); thin box proxy",
+  "notes": "slate gable roof section 10 x 20, rise 7, 1.5 overhang, gutters, rafters",
+  "warnings": [
+   "base not at z=0 (lo.z=-1.90)"
+  ],
+  "render_seconds": 141.4
+ },
+ "Stone_Roof20_Pantile": {
+  "name": "Stone_Roof20_Pantile",
+  "tris": 2108,
+  "parts": {
+   "Body_pantile": 324,
+   "Body_wood_dark": 1728,
+   "Body_iron": 56
+  },
+  "size": [
+   10.04,
+   24.0,
+   9.95
+  ],
+  "lo": [
+   -5.02,
+   -12.0,
+   -1.9
+  ],
+  "hi": [
+   5.02,
+   12.0,
+   8.051
+  ],
+  "fbx": "fbx/Stone_Roof20_Pantile.fbx",
+  "renders": [
+   "renders/Stone_Roof20_Pantile_front.png",
+   "renders/Stone_Roof20_Pantile_back.png",
+   "renders/Stone_Roof20_Pantile_top.png",
+   "renders/Stone_Roof20_Pantile_clay.png"
+  ],
+  "collision": "Stone_Roof20_Pantile_COL - decor only (no collision needed above 22 studs); thin box proxy",
+  "notes": "pantile gable roof section 10 x 20, rise 7, 1.5 overhang, gutters, rafters",
+  "warnings": [
+   "base not at z=0 (lo.z=-1.90)"
+  ],
+  "render_seconds": 138.1
+ },
+ "Stone_Chimney": {
+  "name": "Stone_Chimney",
+  "tris": 1008,
+  "parts": {
+   "Body_stone_wet": 216,
+   "Body_stone": 324,
+   "Body_ashlar": 216,
+   "Body_ashlar_dark": 108,
+   "Body_pantile": 144
+  },
+  "size": [
+   3.9,
+   3.45,
+   36.8
+  ],
+  "lo": [
+   -1.95,
+   -2.6,
+   -1.5
+  ],
+  "hi": [
+   1.95,
+   0.85,
+   35.3
+  ],
+  "fbx": "fbx/Stone_Chimney.fbx",
+  "renders": [
+   "renders/Stone_Chimney_front.png",
+   "renders/Stone_Chimney_back.png",
+   "renders/Stone_Chimney_top.png",
+   "renders/Stone_Chimney_clay.png"
+  ],
+  "collision": "Stone_Chimney_COL - box on the footing only",
+  "notes": "external chimney breast, 33.9 to the cap, two clay pots; sits against a gable's outer face",
+  "warnings": [
+   "base not at z=0 (lo.z=-1.50)",
+   "footprint not centred (cx=0.00, cy=-0.87)"
+  ],
+  "render_seconds": 74.7
+ },
+ "Stone_Porch": {
+  "name": "Stone_Porch",
+  "tris": 1432,
+  "parts": {
+   "Body_ashlar_dark": 108,
+   "Body_stone": 216,
+   "Body_stone_wet": 216,
+   "Body_ashlar": 216,
+   "Body_wood_dark": 324,
+   "Body_slate": 108,
+   "Body_iron": 136,
+   "Body_glass_lit": 108
+  },
+  "size": [
+   10.8,
+   4.09,
+   13.0
+  ],
+  "lo": [
+   -5.4,
+   -4.1,
+   -0.15
+  ],
+  "hi": [
+   5.4,
+   -0.009,
+   12.849
+  ],
+  "fbx": "fbx/Stone_Porch.fbx",
+  "renders": [
+   "renders/Stone_Porch_front.png",
+   "renders/Stone_Porch_back.png",
+   "renders/Stone_Porch_top.png",
+   "renders/Stone_Porch_clay.png"
+  ],
+  "collision": "Stone_Porch_COL - two post boxes; the step is walkable (0.35 high)",
+  "notes": "stone post porch with slate lean-to, step and an unlit lantern; origin at the door centre on the outer face",
+  "warnings": [
+   "base not at z=0 (lo.z=-0.15)",
+   "footprint not centred (cx=0.00, cy=-2.05)"
+  ],
+  "render_seconds": 133.3
+ },
+ "Hall_Roof40": {
+  "name": "Hall_Roof40",
+  "tris": 2728,
+  "parts": {
+   "Body_slate": 324,
+   "Body_wood_dark": 2132,
+   "Body_iron": 272
+  },
+  "size": [
+   10.04,
+   44.42,
+   15.04
+  ],
+  "lo": [
+   -5.02,
+   -22.21,
+   -1.92
+  ],
+  "hi": [
+   5.02,
+   22.21,
+   13.124
+  ],
+  "fbx": "fbx/Hall_Roof40.fbx",
+  "renders": [
+   "renders/Hall_Roof40_front.png",
+   "renders/Hall_Roof40_back.png",
+   "renders/Hall_Roof40_top.png",
+   "renders/Hall_Roof40_clay.png"
+  ],
+  "collision": "Hall_Roof40_COL - thin decor box (roof is above 22 studs)",
+  "notes": "slate roof section 10 x 40, rise 12, two king-post trusses, purlins, gutters",
+  "warnings": [
+   "base not at z=0 (lo.z=-1.92)"
+  ],
+  "render_seconds": 142.8
+ },
+ "Hall_RoofEnd40": {
+  "name": "Hall_RoofEnd40",
+  "tris": 2748,
+  "parts": {
+   "Body_slate": 324,
+   "Body_wood_dark": 2132,
+   "Body_iron": 272,
+   "Body_stone": 8,
+   "Body_glass": 12
+  },
+  "size": [
+   10.17,
+   44.42,
+   15.04
+  ],
+  "lo": [
+   -5.02,
+   -22.21,
+   -1.92
+  ],
+  "hi": [
+   5.15,
+   22.21,
+   13.124
+  ],
+  "fbx": "fbx/Hall_RoofEnd40.fbx",
+  "renders": [
+   "renders/Hall_RoofEnd40_front.png",
+   "renders/Hall_RoofEnd40_back.png",
+   "renders/Hall_RoofEnd40_top.png",
+   "renders/Hall_RoofEnd40_clay.png"
+  ],
+  "collision": "Hall_RoofEnd40_COL - thin decor box (roof is above 22 studs)",
+  "notes": "gable-end slate roof section 10 x 40, rise 12, two king-post trusses, purlins, gutters",
+  "warnings": [
+   "base not at z=0 (lo.z=-1.92)"
+  ],
+  "render_seconds": 135.9
+ },
+ "Hall_ClockGable": {
+  "name": "Hall_ClockGable",
+  "tris": 1252,
+  "parts": {
+   "Body_stone": 16,
+   "Body_ashlar": 524,
+   "Body_clock_face": 124,
+   "Body_brass": 124,
+   "Body_iron": 132,
+   "Body_slate": 332
+  },
+  "size": [
+   11.02,
+   17.25,
+   14.8
+  ],
+  "lo": [
+   -5.508,
+   -1.45,
+   -0.4
+  ],
+  "hi": [
+   5.508,
+   15.8,
+   14.4
+  ],
+  "fbx": "fbx/Hall_ClockGable.fbx",
+  "renders": [
+   "renders/Hall_ClockGable_front.png",
+   "renders/Hall_ClockGable_back.png",
+   "renders/Hall_ClockGable_top.png",
+   "renders/Hall_ClockGable_clay.png"
+  ],
+  "collision": "Hall_ClockGable_COL - decor box (above 22 studs)",
+  "notes": "wall-head clock gable with stone pediment, brass-rimmed dial, bell-cote and slate hood running back into the roof; sits on the quay-side cornice",
+  "warnings": [
+   "base not at z=0 (lo.z=-0.40)",
+   "footprint not centred (cx=0.00, cy=7.17)"
+  ],
+  "render_seconds": 133.5
+ },
+ "Hall_Stall": {
+  "name": "Hall_Stall",
+  "tris": 2436,
+  "parts": {
+   "Body_wood_dark": 540,
+   "Body_ashlar_dark": 432,
+   "Body_wood": 1296,
+   "Body_iron": 84,
+   "Body_brass": 84
+  },
+  "size": [
+   8.4,
+   8.39,
+   8.1
+  ],
+  "lo": [
+   -4.2,
+   -4.193,
+   0.0
+  ],
+  "hi": [
+   4.2,
+   4.193,
+   8.1
+  ],
+  "fbx": "fbx/Hall_Stall.fbx",
+  "renders": [
+   "renders/Hall_Stall_front.png",
+   "renders/Hall_Stall_back.png",
+   "renders/Hall_Stall_top.png",
+   "renders/Hall_Stall_clay.png"
+  ],
+  "collision": "Hall_Stall_COL - one 8 x 8 x 8 box",
+  "notes": "two empty market stalls back to back under one boarded canopy, slate-topped counters, blank name boards, hook rail",
+  "warnings": [],
+  "render_seconds": 148.0
+ },
+ "Wood_Partition10": {
+  "name": "Wood_Partition10",
+  "tris": 768,
+  "parts": {
+   "Body_wood": 108,
+   "Body_wood_dark": 648,
+   "Body_glass": 12
+  },
+  "size": [
+   10.0,
+   0.9,
+   14.0
+  ],
+  "lo": [
+   -5.0,
+   -0.45,
+   0.0
+  ],
+  "hi": [
+   5.0,
+   0.45,
+   14.0
+  ],
+  "fbx": "fbx/Wood_Partition10.fbx",
+  "renders": [
+   "renders/Wood_Partition10_front.png",
+   "renders/Wood_Partition10_back.png",
+   "renders/Wood_Partition10_top.png",
+   "renders/Wood_Partition10_clay.png"
+  ],
+  "collision": "Wood_Partition10_COL - one box",
+  "notes": "timber stud partition 14 high with posts at both ends; doorways are left as gaps",
+  "warnings": [],
+  "render_seconds": 113.8
+ },
+ "Shed_Wall10_Plain": {
+  "name": "Shed_Wall10_Plain",
+  "tris": 2208,
+  "parts": {
+   "Body_stone_wet": 108,
+   "Body_tar": 108,
+   "Body_wood_dark": 432,
+   "Window_wood_dark": 1296,
+   "Window_glass": 24,
+   "Body_iron": 216,
+   "Body_trim": 24
+  },
+  "size": [
+   10.0,
+   1.6,
+   17.2
+  ],
+  "lo": [
+   -5.0,
+   -1.05,
+   -1.2
+  ],
+  "hi": [
+   5.0,
+   0.55,
+   16.0
+  ],
+  "fbx": "fbx/Shed_Wall10_Plain.fbx",
+  "renders": [
+   "renders/Shed_Wall10_Plain_front.png",
+   "renders/Shed_Wall10_Plain_back.png",
+   "renders/Shed_Wall10_Plain_top.png",
+   "renders/Shed_Wall10_Plain_clay.png"
+  ],
+  "collision": "Shed_Wall10_Plain_COL - solid box; door variant keeps the 7-wide opening free",
+  "notes": "tarred vertical-board shed wall, 16 high, wet stone plinth, girts, clerestory windows",
+  "warnings": [
+   "base not at z=0 (lo.z=-1.20)"
+  ],
+  "render_seconds": 127.5
+ },
+ "Shed_Wall10_Door": {
+  "name": "Shed_Wall10_Door",
+  "tris": 3644,
+  "parts": {
+   "Body_stone_wet": 324,
+   "Body_tar": 324,
+   "Body_wood_dark": 648,
+   "Body_iron": 216,
+   "Body_trim": 24,
+   "Door_wood_dark": 432,
+   "Door_tar_wood_dark_iron": 1568,
+   "Door_stone_wet": 108
+  },
+  "size": [
+   13.0,
+   4.31,
+   17.2
+  ],
+  "lo": [
+   -6.5,
+   -3.762,
+   -1.2
+  ],
+  "hi": [
+   6.5,
+   0.55,
+   16.0
+  ],
+  "fbx": "fbx/Shed_Wall10_Door.fbx",
+  "renders": [
+   "renders/Shed_Wall10_Door_front.png",
+   "renders/Shed_Wall10_Door_back.png",
+   "renders/Shed_Wall10_Door_top.png",
+   "renders/Shed_Wall10_Door_clay.png"
+  ],
+  "collision": "Shed_Wall10_Door_COL - solid box; door variant keeps the 7-wide opening free",
+  "notes": "tarred vertical-board shed wall, 16 high, wet stone plinth, girts, 7 x 11 boat door (doors modelled open)",
+  "warnings": [
+   "base not at z=0 (lo.z=-1.20)",
+   "footprint not centred (cx=0.00, cy=-1.61)"
+  ],
+  "render_seconds": 133.4
+ },
+ "Shed_Roof20": {
+  "name": "Shed_Roof20",
+  "tris": 2120,
+  "parts": {
+   "Body_tarfelt": 216,
+   "Body_wood_dark": 1848,
+   "Body_iron": 56
+  },
+  "size": [
+   10.04,
+   23.56,
+   7.71
+  ],
+  "lo": [
+   -5.02,
+   -11.78,
+   -1.395
+  ],
+  "hi": [
+   5.02,
+   11.78,
+   6.311
+  ],
+  "fbx": "fbx/Shed_Roof20.fbx",
+  "renders": [
+   "renders/Shed_Roof20_front.png",
+   "renders/Shed_Roof20_back.png",
+   "renders/Shed_Roof20_top.png",
+   "renders/Shed_Roof20_clay.png"
+  ],
+  "collision": "Shed_Roof20_COL - thin decor box",
+  "notes": "tarred-felt roof section 10 x 20, rise 5.5, standing seams, gutters, rafters",
+  "warnings": [
+   "base not at z=0 (lo.z=-1.39)"
+  ],
+  "render_seconds": 150.7
+ },
+ "Shed_Gable20": {
+  "name": "Shed_Gable20",
+  "tris": 2532,
+  "parts": {
+   "Body_tar": 8,
+   "Door_wood_dark": 432,
+   "Body_glass": 12,
+   "Door_tar_wood_dark_iron": 1568,
+   "Body_wood_dark": 432,
+   "Body_iron": 68,
+   "Body_trim": 12
+  },
+  "size": [
+   20.68,
+   3.72,
+   6.45
+  ],
+  "lo": [
+   -10.339,
+   -3.22,
+   -0.2
+  ],
+  "hi": [
+   10.339,
+   0.5,
+   6.249
+  ],
+  "fbx": "fbx/Shed_Gable20.fbx",
+  "renders": [
+   "renders/Shed_Gable20_front.png",
+   "renders/Shed_Gable20_back.png",
+   "renders/Shed_Gable20_top.png",
+   "renders/Shed_Gable20_clay.png"
+  ],
+  "collision": "Shed_Gable20_COL - decor boxes",
+  "notes": "tarred-board gable with loft hatch (doors half open), hoist beam, wheel and chain, barge boards",
+  "warnings": [
+   "base not at z=0 (lo.z=-0.20)",
+   "footprint not centred (cx=0.00, cy=-1.36)"
+  ],
+  "render_seconds": 135.1
+ },
+ "Trawler_Stern": {
+  "name": "Trawler_Stern",
+  "tris": 7306,
+  "parts": {
+   "Body_boat_black_boat_red": 438,
+   "Body_wood": 300,
+   "Body_boat_red": 2700,
+   "Body_wood_dark": 2736,
+   "Body_boat_black": 216,
+   "Body_iron": 580,
+   "Body_trim": 216,
+   "Body_net": 12,
+   "Body_boat_white": 108
+  },
+  "size": [
+   25.29,
+   18.45,
+   22.16
+  ],
+  "lo": [
+   -12.86,
+   -11.207,
+   -0.013
+  ],
+  "hi": [
+   12.428,
+   7.239,
+   22.146
+  ],
+  "fbx": "fbx/Trawler_Stern.fbx",
+  "renders": [
+   "renders/Trawler_Stern_front.png",
+   "renders/Trawler_Stern_back.png",
+   "renders/Trawler_Stern_top.png",
+   "renders/Trawler_Stern_clay.png"
+  ],
+  "collision": "Trawler_Stern_COL - vertical-walled box over the footprint (nobody can climb the heeled hull); shores and rigging are decor",
+  "notes": "stern section of the heeled trawler: gantry, winch, net coil, otter board, hatch, blank transom name board, two timber shores on the low side",
+  "warnings": [
+   "footprint not centred (cx=-0.22, cy=-1.98)"
+  ],
+  "render_seconds": 120.1
+ },
+ "Trawler_Mid": {
+  "name": "Trawler_Mid",
+  "tris": 4856,
+  "parts": {
+   "Body_boat_black_boat_red": 332,
+   "Body_wood_dark": 2060,
+   "Body_wood": 128,
+   "Body_boat_red": 2160,
+   "Body_iron": 164,
+   "Body_trim": 12
+  },
+  "size": [
+   20.06,
+   16.97,
+   21.76
+  ],
+  "lo": [
+   -10.025,
+   -9.732,
+   -0.013
+  ],
+  "hi": [
+   10.032,
+   7.239,
+   21.746
+  ],
+  "fbx": "fbx/Trawler_Mid.fbx",
+  "renders": [
+   "renders/Trawler_Mid_front.png",
+   "renders/Trawler_Mid_back.png",
+   "renders/Trawler_Mid_top.png",
+   "renders/Trawler_Mid_clay.png"
+  ],
+  "collision": "Trawler_Mid_COL - two cheek boxes + a deck slab above the passage; passage 7 wide, 10+ high",
+  "notes": "midship section: the breach. Two hull cheeks with exposed frames and floor timbers either side of a 7-wide walk-through passage; the deck bridges it 10 (low side) to 16 (high side) studs up",
+  "warnings": [
+   "footprint not centred (cx=0.00, cy=-1.25)"
+  ],
+  "render_seconds": 124.2
+ },
+ "Trawler_Bow": {
+  "name": "Trawler_Bow",
+  "tris": 7180,
+  "parts": {
+   "Body_boat_black_boat_red": 400,
+   "Body_wood": 180,
+   "Body_boat_red": 2428,
+   "Body_wood_dark": 2232,
+   "Body_iron": 232,
+   "Body_boat_white": 216,
+   "Body_boat_black": 376,
+   "Window_glass": 96,
+   "Window_wood_dark": 864,
+   "Body_wood_paint": 108,
+   "Body_trim": 48
+  },
+  "size": [
+   30.53,
+   17.77,
+   31.95
+  ],
+  "lo": [
+   -14.063,
+   -10.603,
+   0.0
+  ],
+  "hi": [
+   16.47,
+   7.165,
+   31.954
+  ],
+  "fbx": "fbx/Trawler_Bow.fbx",
+  "renders": [
+   "renders/Trawler_Bow_front.png",
+   "renders/Trawler_Bow_back.png",
+   "renders/Trawler_Bow_top.png",
+   "renders/Trawler_Bow_clay.png"
+  ],
+  "collision": "Trawler_Bow_COL - hull boxes either side of the split, keelson box 3 high, deck slab above; split passage 6 wide",
+  "notes": "bow section: wheelhouse, funnel and mast, blank name board, anchor winch; the hull is split 6 wide (V4) with the keelson timber 3 high lying across the passage; two shores",
+  "warnings": [
+   "footprint not centred (cx=1.20, cy=-1.72)"
+  ],
+  "render_seconds": 108.5
+ },
+ "Rope_Mooring": {
+  "name": "Rope_Mooring",
+  "tris": 1356,
+  "parts": {
+   "Body_trim": 384,
+   "Body_iron": 972
+  },
+  "size": [
+   0.7,
+   21.1,
+   17.79
+  ],
+  "lo": [
+   -0.35,
+   -21.283,
+   0.85
+  ],
+  "hi": [
+   0.35,
+   -0.18,
+   18.636
+  ],
+  "fbx": "fbx/Rope_Mooring.fbx",
+  "renders": [
+   "renders/Rope_Mooring_front.png",
+   "renders/Rope_Mooring_back.png",
+   "renders/Rope_Mooring_top.png",
+   "renders/Rope_Mooring_clay.png"
+  ],
+  "collision": "box collision per part - no collision (decor)",
+  "notes": "20.9-long hemp mooring rope with a sag, from the iron ring in the quay wall face (origin, ring at 5.4) to the bitt on the trawler's port rail (18.4 up); chain tail down the wall; runs towards -Y (south)",
+  "warnings": [
+   "base not at z=0 (lo.z=0.85)",
+   "footprint not centred (cx=0.00, cy=-10.73)"
+  ],
+  "render_seconds": 86.9
+ },
+ "Quay_Wall10": {
+  "name": "Quay_Wall10",
+  "tris": 1644,
+  "parts": {
+   "Body_stone_wet": 216,
+   "Body_ashlar": 648,
+   "Body_ashlar_dark": 108,
+   "Body_iron": 420,
+   "Body_trim": 36,
+   "Body_wood_dark": 216
+  },
+  "size": [
+   10.0,
+   3.54,
+   14.55
+  ],
+  "lo": [
+   -5.0,
+   -2.14,
+   -6.0
+  ],
+  "hi": [
+   5.0,
+   1.4,
+   8.55
+  ],
+  "fbx": "fbx/Quay_Wall10.fbx",
+  "renders": [
+   "renders/Quay_Wall10_front.png",
+   "renders/Quay_Wall10_back.png",
+   "renders/Quay_Wall10_top.png",
+   "renders/Quay_Wall10_clay.png"
+  ],
+  "collision": "Quay_Wall10_COL - one box (collision from z -6.25 to 8.75)",
+  "notes": "ashlar harbour wall module 8.5 above the bed (+6 skirt), battered foot, coping, ring and fenders; also the sea wall facing the channel",
+  "warnings": [
+   "base not at z=0 (lo.z=-6.00)"
+  ],
+  "render_seconds": 138.9
+ },
+ "Quay_Pier": {
+  "name": "Quay_Pier",
+  "tris": 1428,
+  "parts": {
+   "Body_stone_wet": 120,
+   "Body_ashlar": 216,
+   "Body_ashlar_dark": 108,
+   "Body_iron": 948,
+   "Body_trim": 36
+  },
+  "size": [
+   4.2,
+   4.27,
+   15.14
+  ],
+  "lo": [
+   -2.1,
+   -2.17,
+   -6.0
+  ],
+  "hi": [
+   2.1,
+   2.1,
+   9.14
+  ],
+  "fbx": "fbx/Quay_Pier.fbx",
+  "renders": [
+   "renders/Quay_Pier_front.png",
+   "renders/Quay_Pier_back.png",
+   "renders/Quay_Pier_top.png",
+   "renders/Quay_Pier_clay.png"
+  ],
+  "collision": "Quay_Pier_COL - one box",
+  "notes": "pier post with coping and a recessed iron ladder (rungs from the bed to the coping); caps wall ends, gaps and corners",
+  "warnings": [
+   "base not at z=0 (lo.z=-6.00)"
+  ],
+  "render_seconds": 132.6
+ },
+ "Harbour_Steps": {
+  "name": "Harbour_Steps",
+  "tris": 4328,
+  "parts": {
+   "Body_ashlar": 1944,
+   "Body_ashlar_dark": 1728,
+   "Body_stone_wet": 216,
+   "Body_iron": 440
+  },
+  "size": [
+   40.3,
+   12.0,
+   10.92
+  ],
+  "lo": [
+   -20.15,
+   -6.0,
+   -0.02
+  ],
+  "hi": [
+   20.15,
+   6.0,
+   10.9
+  ],
+  "fbx": "fbx/Harbour_Steps.fbx",
+  "renders": [
+   "renders/Harbour_Steps_front.png",
+   "renders/Harbour_Steps_back.png",
+   "renders/Harbour_Steps_top.png",
+   "renders/Harbour_Steps_clay.png"
+  ],
+  "collision": "Harbour_Steps_COL - thin sloped slab on the 11.3-degree plane (walk surface), rails are decor",
+  "notes": "16 shallow stone steps (rise 0.5, tread 2.5 = 11.3 degrees), cheek walls, double iron handrails, weed at the foot; high end +X",
+  "warnings": [],
+  "render_seconds": 144.6
+ },
+ "Harbour_Slipway": {
+  "name": "Harbour_Slipway",
+  "tris": 1872,
+  "parts": {
+   "Body_ashlar_dark": 108,
+   "Body_stone_wet": 228,
+   "Body_wood_dark": 1296,
+   "Body_ashlar": 216,
+   "Body_iron": 24
+  },
+  "size": [
+   40.18,
+   16.0,
+   9.44
+  ],
+  "lo": [
+   -20.088,
+   -8.0,
+   -0.4
+  ],
+  "hi": [
+   20.088,
+   8.0,
+   9.038
+  ],
+  "fbx": "fbx/Harbour_Slipway.fbx",
+  "renders": [
+   "renders/Harbour_Slipway_front.png",
+   "renders/Harbour_Slipway_back.png",
+   "renders/Harbour_Slipway_top.png",
+   "renders/Harbour_Slipway_clay.png"
+  ],
+  "collision": "Harbour_Slipway_COL - thin sloped slab on the walking plane",
+  "notes": "stone slipway 40 x 16 rising 8, timber skids with an iron track, kerbs and sleepers; high end +X. Also used for the lifeboat ramp (concrete underneath in the terrain)",
+  "warnings": [
+   "base not at z=0 (lo.z=-0.40)"
+  ],
+  "render_seconds": 147.4
+ },
+ "Wall_Garden10": {
+  "name": "Wall_Garden10",
+  "tris": 1728,
+  "parts": {
+   "Body_stone_wet": 216,
+   "Body_stone": 108,
+   "Body_ashlar": 1080,
+   "Body_ashlar_dark": 324
+  },
+  "size": [
+   10.0,
+   1.7,
+   3.95
+  ],
+  "lo": [
+   -5.0,
+   -0.85,
+   -0.6
+  ],
+  "hi": [
+   5.0,
+   0.85,
+   3.35
+  ],
+  "fbx": "fbx/Wall_Garden10.fbx",
+  "renders": [
+   "renders/Wall_Garden10_front.png",
+   "renders/Wall_Garden10_back.png",
+   "renders/Wall_Garden10_top.png",
+   "renders/Wall_Garden10_clay.png"
+  ],
+  "collision": "Wall_Garden10_COL - one box",
+  "notes": "3.5-high drystone garden wall: wet foot, rounded cope stones, through-stones (a vaultable low wall)",
+  "warnings": [
+   "base not at z=0 (lo.z=-0.60)"
+  ],
+  "render_seconds": 110.9
+ },
+ "Wall_Garden10_Gate": {
+  "name": "Wall_Garden10_Gate",
+  "tris": 2076,
+  "parts": {
+   "Body_stone": 216,
+   "Body_stone_wet": 216,
+   "Body_ashlar": 432,
+   "Body_iron": 1212
+  },
+  "size": [
+   10.4,
+   5.11,
+   6.7
+  ],
+  "lo": [
+   -5.2,
+   -4.111,
+   -0.6
+  ],
+  "hi": [
+   5.2,
+   1.0,
+   6.1
+  ],
+  "fbx": "fbx/Wall_Garden10_Gate.fbx",
+  "renders": [
+   "renders/Wall_Garden10_Gate_front.png",
+   "renders/Wall_Garden10_Gate_back.png",
+   "renders/Wall_Garden10_Gate_top.png",
+   "renders/Wall_Garden10_Gate_clay.png"
+  ],
+  "collision": "Wall_Garden10_Gate_COL - two post boxes; opening free",
+  "notes": "gateway module: two cap-stoned gateposts either side of a 7-wide opening, iron gate hung open (Door_Gate), hinge straps",
+  "warnings": [
+   "base not at z=0 (lo.z=-0.60)",
+   "footprint not centred (cx=0.00, cy=-1.56)"
+  ],
+  "render_seconds": 103.1
+ },
+ "Wall_Yard10": {
+  "name": "Wall_Yard10",
+  "tris": 804,
+  "parts": {
+   "Body_stone_wet": 216,
+   "Body_stone": 108,
+   "Body_ashlar": 108,
+   "Body_ashlar_dark": 108,
+   "Body_iron": 216,
+   "Body_trim": 24,
+   "Body_glass": 24
+  },
+  "size": [
+   10.2,
+   2.4,
+   8.85
+  ],
+  "lo": [
+   -5.1,
+   -1.2,
+   -0.6
+  ],
+  "hi": [
+   5.1,
+   1.2,
+   8.25
+  ],
+  "fbx": "fbx/Wall_Yard10.fbx",
+  "renders": [
+   "renders/Wall_Yard10_front.png",
+   "renders/Wall_Yard10_back.png",
+   "renders/Wall_Yard10_top.png",
+   "renders/Wall_Yard10_clay.png"
+  ],
+  "collision": "Wall_Yard10_COL - one box",
+  "notes": "8-high mortared yard wall: wet plinth, cope slab, iron wall ties with rust runs, weep holes",
+  "warnings": [
+   "base not at z=0 (lo.z=-0.60)"
+  ],
+  "render_seconds": 113.5
+ },
+ "Lane_LampPost": {
+  "name": "Lane_LampPost",
+  "tris": 400,
+  "parts": {
+   "Body_iron": 376,
+   "Body_glass": 12,
+   "Body_trim": 12
+  },
+  "size": [
+   1.9,
+   1.9,
+   15.9
+  ],
+  "lo": [
+   -0.95,
+   -0.95,
+   0.0
+  ],
+  "hi": [
+   0.95,
+   0.95,
+   15.9
+  ],
+  "fbx": "fbx/Lane_LampPost.fbx",
+  "renders": [
+   "renders/Lane_LampPost_front.png",
+   "renders/Lane_LampPost_back.png",
+   "renders/Lane_LampPost_top.png",
+   "renders/Lane_LampPost_clay.png"
+  ],
+  "collision": "Lane_LampPost_COL - one box",
+  "notes": "cast-iron street lamp 15.9 to the finial, fluted base, ladder bar, lantern with a dead glass; the builder lights only one or two",
+  "warnings": [],
+  "render_seconds": 66.7
+ },
+ "Rock_L": {
+  "name": "Rock_L",
+  "tris": 2124,
+  "parts": {
+   "Body_rock": 2000,
+   "Body_ashlar_dark": 52,
+   "Body_weed": 72
+  },
+  "size": [
+   14.52,
+   11.2,
+   10.26
+  ],
+  "lo": [
+   -8.035,
+   -5.309,
+   -1.33
+  ],
+  "hi": [
+   6.487,
+   5.896,
+   8.929
+  ],
+  "fbx": "fbx/Rock_L.fbx",
+  "renders": [
+   "renders/Rock_L_front.png",
+   "renders/Rock_L_back.png",
+   "renders/Rock_L_top.png",
+   "renders/Rock_L_clay.png"
+  ],
+  "collision": "Rock_L_COL - two boxes",
+  "notes": "sea-cliff boulder cluster 11 wide, 7.5 high: fractured main rock, side and shoulder boulders, salt band and weed skirt; scale 0.4-1.1 for smaller rocks",
+  "warnings": [
+   "base not at z=0 (lo.z=-1.33)",
+   "footprint not centred (cx=-0.77, cy=0.29)"
+  ],
+  "render_seconds": 101.8
+ },
+ "Tree_Bent": {
+  "name": "Tree_Bent",
+  "tris": 1699,
+  "parts": {
+   "Body_bark": 419,
+   "Body_leaf": 1280
+  },
+  "size": [
+   10.84,
+   6.96,
+   14.06
+  ],
+  "lo": [
+   -1.749,
+   -3.149,
+   -0.054
+  ],
+  "hi": [
+   9.087,
+   3.81,
+   14.001
+  ],
+  "fbx": "fbx/Tree_Bent.fbx",
+  "renders": [
+   "renders/Tree_Bent_front.png",
+   "renders/Tree_Bent_back.png",
+   "renders/Tree_Bent_top.png",
+   "renders/Tree_Bent_clay.png"
+  ],
+  "collision": "Tree_Bent_COL - trunk box only",
+  "notes": "wind-bent coastal tree: trunk leaning 5 studs downwind (+X) over 13 high, five streaming branches with dark foliage lumps",
+  "warnings": [
+   "footprint not centred (cx=3.67, cy=0.33)"
+  ],
+  "render_seconds": 90.4
+ },
+ "Lighthouse": {
+  "name": "Lighthouse",
+  "tris": 2920,
+  "parts": {
+   "Body_rock": 480,
+   "Body_stone_wet": 92,
+   "Body_ashlar_dark": 552,
+   "Body_plaster": 184,
+   "Body_stone": 260,
+   "Window_glass": 48,
+   "Door_wood_dark": 108,
+   "Door_wood": 108,
+   "Door_stone_wet": 108,
+   "Body_iron": 848,
+   "Body_glass": 76,
+   "Body_lamp_lit": 44,
+   "Body_trim": 12
+  },
+  "size": [
+   36.65,
+   29.11,
+   63.54
+  ],
+  "lo": [
+   -18.356,
+   -15.39,
+   -1.644
+  ],
+  "hi": [
+   18.295,
+   13.717,
+   61.9
+  ],
+  "fbx": "fbx/Lighthouse.fbx",
+  "renders": [
+   "renders/Lighthouse_front.png",
+   "renders/Lighthouse_back.png",
+   "renders/Lighthouse_top.png",
+   "renders/Lighthouse_clay.png"
+  ],
+  "collision": "Lighthouse_COL - islet box only (outside the playable area)",
+  "notes": "62-high lighthouse on a rock islet: five tapering courses, slit windows, arched keeper's door, gallery with 24 balusters, lantern room with a dim core, iron dome (outside the playable square; the builder adds the sweeping beam)",
+  "warnings": [
+   "base not at z=0 (lo.z=-1.64)",
+   "footprint not centred (cx=-0.03, cy=-0.84)"
+  ],
+  "render_seconds": 94.4
+ },
+ "Lookout": {
+  "name": "Lookout",
+  "tris": 4208,
+  "parts": {
+   "Body_stone_wet": 108,
+   "Body_stone": 108,
+   "Body_ashlar": 648,
+   "Body_glass": 60,
+   "Door_wood_dark": 756,
+   "Door_wood": 108,
+   "Door_stone_wet": 108,
+   "Body_wood_dark": 2268,
+   "Body_slate": 12,
+   "Body_iron": 20,
+   "Body_canvas": 12
+  },
+  "size": [
+   12.8,
+   13.1,
+   35.0
+  ],
+  "lo": [
+   -6.4,
+   -6.7,
+   -0.4
+  ],
+  "hi": [
+   6.4,
+   6.4,
+   34.6
+  ],
+  "fbx": "fbx/Lookout.fbx",
+  "renders": [
+   "renders/Lookout_front.png",
+   "renders/Lookout_back.png",
+   "renders/Lookout_top.png",
+   "renders/Lookout_clay.png"
+  ],
+  "collision": "Lookout_COL - one box (not enterable: the door is boarded)",
+  "notes": "coastguard lookout, exterior only: 17-high stone tower with slit windows, boarded door, glazed watch room under a hipped slate roof, flagpole with a tattered flag",
+  "warnings": [
+   "base not at z=0 (lo.z=-0.40)"
+  ],
+  "render_seconds": 84.9
+ },
+ "Sky_Cloud": {
+  "name": "Sky_Cloud",
+  "tris": 754,
+  "parts": {
+   "Body_sky_cloud": 754
+  },
+  "size": [
+   760.0,
+   760.0,
+   380.0
+  ],
+  "lo": [
+   -380.0,
+   -380.0,
+   0.0
+  ],
+  "hi": [
+   380.0,
+   380.0,
+   380.0
+  ],
+  "fbx": "fbx/Sky_Cloud.fbx",
+  "renders": [
+   "renders/Sky_Cloud_front.png",
+   "renders/Sky_Cloud_clay.png"
+  ],
+  "collision": "box collision per part - none (decor)",
+  "notes": "inward-facing cloud dome, radius 380, near-black cloud texture with a faint emissive lift",
+  "warnings": [],
+  "render_seconds": 30.3
+ },
+ "Sky_Ring": {
+  "name": "Sky_Ring",
+  "tris": 360,
+  "parts": {
+   "Body_hill_ring": 144,
+   "Body_headland_ring": 72,
+   "Body_surf": 144
+  },
+  "size": [
+   599.99,
+   630.0,
+   170.0
+  ],
+  "lo": [
+   -299.996,
+   -330.0,
+   -30.0
+  ],
+  "hi": [
+   299.996,
+   300.0,
+   140.0
+  ],
+  "fbx": "fbx/Sky_Ring.fbx",
+  "renders": [
+   "renders/Sky_Ring_front.png",
+   "renders/Sky_Ring_clay.png"
+  ],
+  "collision": "box collision per part - none (decor)",
+  "notes": "boundary ring: wooded hill silhouette (N/E/W, r 300), far headland silhouette (S, r 330) and a surf-streak sheet on the sea; decor only",
+  "warnings": [
+   "base not at z=0 (lo.z=-30.00)",
+   "footprint not centred (cx=0.00, cy=-15.00)"
+  ],
+  "render_seconds": 29.7
+ },
+ "Boat_Dory": {
+  "name": "Boat_Dory",
+  "tris": 4060,
+  "parts": {
+   "Body_boat_green_wood": 656,
+   "Body_wood": 448,
+   "Body_wood_dark": 2808,
+   "Body_iron": 148
+  },
+  "size": [
+   11.34,
+   4.18,
+   4.01
+  ],
+  "lo": [
+   -5.51,
+   -2.639,
+   0.0
+  ],
+  "hi": [
+   5.833,
+   1.539,
+   4.009
+  ],
+  "fbx": "fbx/Boat_Dory.fbx",
+  "renders": [
+   "renders/Boat_Dory_front.png",
+   "renders/Boat_Dory_back.png",
+   "renders/Boat_Dory_top.png",
+   "renders/Boat_Dory_clay.png"
+  ],
+  "collision": "Boat_Dory_COL - one box over the footprint",
+  "notes": "clinker dory lying on its side on the mud: thwarts, knees, keel, stem and sternpost, rowlocks, an oar on the ground; open side faces south (-Y)",
+  "warnings": [],
+  "render_seconds": 104.2
+ },
+ "Boat_Skiff": {
+  "name": "Boat_Skiff",
+  "tris": 2144,
+  "parts": {
+   "Body_boat_blue_wood": 716,
+   "Body_boat_blue": 108,
+   "Body_wood": 432,
+   "Body_wood_dark": 216,
+   "Body_boat_white": 216,
+   "Body_boat_black": 216,
+   "Body_iron": 116,
+   "Body_boat_red": 108,
+   "Body_trim": 16
+  },
+  "size": [
+   18.76,
+   4.67,
+   5.04
+  ],
+  "lo": [
+   -9.1,
+   -2.337,
+   0.0
+  ],
+  "hi": [
+   9.662,
+   2.337,
+   5.039
+  ],
+  "fbx": "fbx/Boat_Skiff.fbx",
+  "renders": [
+   "renders/Boat_Skiff_front.png",
+   "renders/Boat_Skiff_back.png",
+   "renders/Boat_Skiff_top.png",
+   "renders/Boat_Skiff_clay.png"
+  ],
+  "collision": "Boat_Skiff_COL - one box over the footprint",
+  "notes": "open skiff with transom and a tilted outboard, thwarts and floor, painter rope, lying on its side; open side faces south",
+  "warnings": [],
+  "render_seconds": 84.4
+ },
+ "Boat_Crabber": {
+  "name": "Boat_Crabber",
+  "tris": 3472,
+  "parts": {
+   "Body_boat_blue_wood": 896,
+   "Body_boat_blue": 108,
+   "Body_wood_dark": 1864,
+   "Body_wood": 108,
+   "Body_boat_white": 108,
+   "Body_boat_red": 108,
+   "Window_glass": 48,
+   "Body_boat_black": 36,
+   "Body_iron": 144,
+   "Body_trim": 52
+  },
+  "size": [
+   22.05,
+   8.07,
+   7.77
+  ],
+  "lo": [
+   -11.05,
+   -4.036,
+   0.0
+  ],
+  "hi": [
+   11.0,
+   4.036,
+   7.772
+  ],
+  "fbx": "fbx/Boat_Crabber.fbx",
+  "renders": [
+   "renders/Boat_Crabber_front.png",
+   "renders/Boat_Crabber_back.png",
+   "renders/Boat_Crabber_top.png",
+   "renders/Boat_Crabber_clay.png"
+  ],
+  "collision": "Boat_Crabber_COL - one box over the footprint",
+  "notes": "crab boat lying on its side: wheelhouse and mast forward, hauler davit and block, stanchions, rope coil; open side faces south",
+  "warnings": [],
+  "render_seconds": 89.3
+ },
+ "Lifeboat": {
+  "name": "Lifeboat",
+  "tris": 4576,
+  "parts": {
+   "Body_boat_blue_wood": 896,
+   "Body_boat_orange": 756,
+   "Body_wood_dark": 540,
+   "Body_boat_blue": 108,
+   "Window_glass": 60,
+   "Body_iron": 2000,
+   "Body_boat_black": 216
+  },
+  "size": [
+   33.55,
+   9.03,
+   16.4
+  ],
+  "lo": [
+   -14.5,
+   -4.515,
+   0.0
+  ],
+  "hi": [
+   19.05,
+   4.515,
+   16.4
+  ],
+  "fbx": "fbx/Lifeboat.fbx",
+  "renders": [
+   "renders/Lifeboat_front.png",
+   "renders/Lifeboat_back.png",
+   "renders/Lifeboat_top.png",
+   "renders/Lifeboat_clay.png"
+  ],
+  "collision": "Lifeboat_COL - one box over the hull and carriage",
+  "notes": "28-long lifeboat upright on a four-wheel launching carriage: orange cabin and strakes, radar arch, stanchions, rusted steel girders",
+  "warnings": [
+   "footprint not centred (cx=2.27, cy=0.00)"
+  ],
+  "render_seconds": 86.9
+ },
+ "Decal_PurpleLeak": {
+  "name": "Decal_PurpleLeak",
+  "tris": 2,
+  "parts": {
+   "Body_leak_purple": 2
+  },
+  "size": [
+   12.0,
+   12.0,
+   0.0
+  ],
+  "lo": [
+   -6.0,
+   -6.0,
+   0.03
+  ],
+  "hi": [
+   6.0,
+   6.0,
+   0.03
+  ],
+  "fbx": "fbx/Decal_PurpleLeak.fbx",
+  "renders": [
+   "renders/Decal_PurpleLeak_front.png",
+   "renders/Decal_PurpleLeak_top.png",
+   "renders/Decal_PurpleLeak_clay.png"
+  ],
+  "collision": "box collision per part - none (decor)",
+  "notes": "deep-violet light leaking from cracks (obelisks); single quad 12.0 x 12.0, alpha texture; subtle by design",
+  "warnings": [],
+  "render_seconds": 82.8
+ },
+ "Decal_RedVeins": {
+  "name": "Decal_RedVeins",
+  "tris": 2,
+  "parts": {
+   "Body_veins_red": 2
+  },
+  "size": [
+   14.0,
+   14.0,
+   0.0
+  ],
+  "lo": [
+   -7.0,
+   -7.0,
+   0.03
+  ],
+  "hi": [
+   7.0,
+   7.0,
+   0.03
+  ],
+  "fbx": "fbx/Decal_RedVeins.fbx",
+  "renders": [
+   "renders/Decal_RedVeins_front.png",
+   "renders/Decal_RedVeins_top.png",
+   "renders/Decal_RedVeins_clay.png"
+  ],
+  "collision": "box collision per part - none (decor)",
+  "notes": "thin dark red veins through the ground (altars); single quad 14.0 x 14.0, alpha texture; subtle by design",
+  "warnings": [],
+  "render_seconds": 85.8
+ }
+}

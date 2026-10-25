@@ -53,11 +53,11 @@ the gate. **The Anchor** (x -2..28, z -60..-40) is the shack tile: bar window V3
 a barrel yard that holds obelisk O4.
 
 **E. Boat Sheds and Net Lofts.** Two 40-long tarred sheds with doors at both ends (P4, P5) on the far (west) quay,
-three net lofts and a store, the winch at the head of the slipway, nets, pots and bollards on the quay.
+three net lofts and a store, the slipway at the head of the quay.
 
 **F. Lifeboat Station and Headland.** A stone station with open bay doors (P10) on the east quay, its ramp running down
 into the harbour; the headland path climbs to the coastguard lookout; the lighthouse stands on the point south of the
-map. Rocks and gorse (P12) make filler loops. Exit gate G2 at the east edge of the path.
+map. Rocks (P12) and a low stone wall make filler loops. Exit gate G2 at the east edge of the path.
 
 **G. Hatch area.** Five candidate pads: the drain at the foot of the main street, the cellar trapdoor in the Anchor's
 yard, the sluice cover under the trawler breach, a drain on the upper lane, a drain on the west quay.
@@ -75,13 +75,13 @@ yard, the sluice cover under the trawler breach, a drain on the upper lane, a dr
 | L7 T1 west yards | medium | Gateways P7 and low wall V9; altar A4; stub wall and tall south wall. |
 | L8 T1 east yards | medium | Gateway P8, gate runs and alleys, altar A6, obelisk O7. |
 | L9 T2 east yards | medium | Gate runs with open alley modules; altars A10, A11 and A14. |
-| L10 Chandlery + lofts | medium | Chandlery door P6, net loft doors P11, nets and pots on the quay lane. |
-| L11 Slipway + crabber | medium | Beached crabber against the quay wall (P9), slipway, bollards and the winch. |
-| L12 Market apron | medium | Low quay wall V5, crane and the loading bay door. |
-| L13 Headland rocks | medium | Rock-to-rock pallet P12, low stone wall and gorse. Altars A15, A16. |
+| L10 Chandlery + lofts | medium | Chandlery door P6 and net loft doors P11 on the quay lane. |
+| L11 Slipway + crabber | medium | Beached crabber against the quay wall (P9) and the slipway. |
+| L12 Market apron | medium | Low quay wall V5 and the loading bay door. |
+| L13 Headland rocks | medium | Rock-to-rock pallet P12 and a low stone wall. Altars A15, A16. |
 | L14 T0 cottage rows | weak | Cottage doors and vault V7; short alleys. |
 | L15 Top terrace / gate | weak | Open top of the main street, G1 gate flank walls, altars A12 and A13. |
-| L16 Lookout path | weak | Path to the coastguard lookout; gorse only. |
+| L16 Lookout path | weak | Path to the coastguard lookout; open grass and rocks. |
 | D1 harbour bed (intended dead zone) | dead | Open mud between the walls. |
 | D2 north wood edge | dead | Trees and rocks above the east cottages. |
 
@@ -161,15 +161,15 @@ Tile balance: 6 strong, 7 medium, 3 weak, 2 dead zones + the harbour bed = 18 ar
 
 ## Traversal and sightlines
 
-- Route G1 -> G2 (gate to gate): 366 studs = 20 s at 18.4 studs/s
+- Route G1 -> G2 (gate to gate): 365 studs = 20 s at 18.4 studs/s
 - Route NW corner -> SE headland: 540 studs = 29 s at 18.4 studs/s
-- Route W -> E along the T1 lane: 374 studs = 20 s at 18.4 studs/s
+- Route W -> E along the T1 lane: 372 studs = 20 s at 18.4 studs/s
 - Route N -> S: main street to the quay: 264 studs = 14 s at 18.4 studs/s
 - Sightline main street (3D: band crests + fog cut it): open for 254 of 254 studs
-- Sightline quay lane: open for 11 of 150 studs (cut by Winch)
+- Sightline quay lane: open for 150 of 150 studs
 - Sightline T1 lanes: open for 49 of 372 studs (cut by T1W_end_0_0)
 - Sightline harbour bed: open for 40 of 140 studs (cut by Trawler_Stern)
-- Sightline hall to headland: open for 16 of 136 studs (cut by Crane)
+- Sightline hall to headland: open for 54 of 136 studs (cut by Lifeboat_N_0)
 
 ## Marker table
 
@@ -229,7 +229,7 @@ Tile balance: 6 strong, 7 medium, 3 weak, 2 dead zones + the harbour bed = 18 ar
 | 52 | HatchSpawn | -97 | 100 | 0 | (0.0, -1.0) | Pad=6x6 | drain grate on the west quay lane |
 | 53 | Locker | 75 | 27.5 | 0 | (0.0, -1.0) |  | market hall cold store, north wall |
 | 54 | Locker | 55 | 27.5 | 0 | (0.0, -1.0) |  | market hall auction office, north wall |
-| 55 | Locker | 6 | -58.5 | 0 | (0.0, -1.0) |  | the Anchor bar room, north wall |
+| 55 | Locker | 26.6 | -56 | 90 | (1.0, -0.0) |  | the Anchor snug, east wall |
 | 56 | Locker | 100 | 103.5 | 0 | (0.0, -1.0) |  | lifeboat station, north wall |
 | 57 | Locker | -41 | 53.5 | 0 | (0.0, -1.0) |  | chandlery stock room, north wall |
 | 58 | Locker | 68.5 | 30 | 90 | (1.0, -0.0) |  | market hall ice room, east wall |

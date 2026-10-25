@@ -13,8 +13,8 @@ R = ROOT / "renders"
 man = json.loads((R / "manifest.json").read_text())
 assets = {k: v for k, v in man.items() if not k.startswith("_")}
 
-GROUPS = [("Huts", "Hut_"), ("Lodge kit", "Lodge_"), ("Furniture", "Furn_"), ("Vehicles", "Vehicle_"), ("Ice set", "Ice_"), ("Snow berms", "Snow_"),
-          ("Fishing gear", "Gear_"), ("Shore", "Shore_"), ("Trees", "Tree_"), ("Rocks", "Rock_"), ("Fences + signs + props", ("Fence_", "Sign_", "Prop_")), ("Sky + boundary", "Sky_")]
+GROUPS = [("Stone kit", "Stone_"), ("Hall", ("Hall_", "Wood_")), ("Sheds", "Shed_"), ("Trawler", ("Trawler_", "Rope_")), ("Harbour", ("Quay_", "Harbour_")),
+          ("Boats", ("Boat_", "Lifeboat")), ("Lanes", ("Wall_", "Lane_")), ("Nature", ("Rock_", "Tree_", "Decal_")), ("Landmarks", ("Lighthouse", "Lookout")), ("Sky", "Sky_")]
 
 def group_of(name):
     for g, pre in GROUPS:

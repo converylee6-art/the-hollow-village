@@ -66,7 +66,7 @@ TERRAIN = {
     "Boundary": [dict(Side="N", Height=64, Ramp=42, Inset=0, Top="Grass"), dict(Side="E", Height=46, Ramp=42, Inset=0, Top="Rock"),
                  dict(Side="W", Height=52, Ramp=42, Inset=0, Top="Rock")],
     # terrain Water: wherever the ground is below Surface inside the polygon
-    "Water": [dict(Name="Sea", Poly=[[-EXT - 20, 138], [EXT + 20, 138], [EXT + 20, EXT + 20], [-EXT - 20, EXT + 20]], Surface=Y_SEA),
+    "Water": [dict(Name="Sea", Poly=[[-EXT - 40, 138], [EXT + 40, 138], [EXT + 40, EXT + 40], [-EXT - 40, EXT + 40]], Surface=Y_SEA),
               dict(Name="ChannelSheet", Poly=[[-92, 124], [68, 124], [68, 132], [-92, 132]], Surface=-2.2)],
     # invisible walls that keep players off the cliff edges / out of the sea (centre x, z, size x, z, height)
     "Barriers": [],
@@ -237,10 +237,10 @@ m.add(Rect("SlipwayZone", "floor", -62, 102, 16, 40, 0, solid=False, see=False, 
 m.add(Rect("StepsAZone", "floor", 42, 89, 46, 12, 0, solid=False, see=False, color="#5a5a58", label="steps A"))
 m.add(Rect("StepsBZone", "floor", -85, 103, 12, 42, 0, solid=False, see=False, color="#5a5a58", label="steps B"))
 m.add(Rect("RampZone", "floor", 68, 112, 46, 18, 0, solid=False, see=False, color="#5a5a58", label="boat ramp"))
-put("Harbour_Slipway", -62, 102, 0, "abs", 0.0, "Harbour")
-put("Harbour_Steps", 42, 89, 90, "abs", 0.0, "Harbour")
-put("Harbour_Steps", -85, 104, 0, "abs", 0.0, "Harbour")
-put("Harbour_Slipway", 68, 112, 270, "abs", 0.0, "Harbour")
+put("Harbour_Slipway", -62, 102, 90, "abs", 0.0, "Harbour")
+put("Harbour_Steps", 42, 89, 0, "abs", 0.0, "Harbour")
+put("Harbour_Steps", -85, 104, 90, "abs", 0.0, "Harbour")
+put("Harbour_Slipway", 68, 112, 0, "abs", 0.0, "Harbour")
 
 # ---- the stranded trawler (60 long, heeled to the south, bow east). Three modules; the breach and the split are the
 #      two narrow passages through the hull. Plan solids = the hull sections either side of each passage.
@@ -252,12 +252,14 @@ m.add(Rect("Trawler_Keelson", "prop", 24 + TRX, 109, 6, 2.4, 0, height=3.0, see=
 for i, x in enumerate((-26, -16, 16, 28)):                                                               # timber shores on the low (south) side
     m.add(Line(f"Shore{i}", "prop", [(x + TRX, 119), (x + TRX, 123)], 1.2, height=9, see=False, color="#6a5030"))
 m.labels += [(-1 + TRX, 109, "STRANDED TRAWLER", 12)]
+for px, pz in [(-92, 82), (-72, 82), (-52, 82), (48, 82), (68, 82), (-92, 102), (68, 102), (68, 122), (-92, 132), (68, 132)]:
+    QUAY.append(dict(a="Quay_Pier", x=px, z=pz, r=0, y=0.0, s=1.0))
 put("Trawler_Stern", -22 + TRX, 109, 0, "ground", None, "Vehicle")
 put("Trawler_Mid", 0 + TRX, 109, 0, "ground", None, "Vehicle")
-put("Trawler_Bow", 22 + TRX, 109, 0, "ground", None, "Vehicle")
+put("Trawler_Bow", 21 + TRX, 109, 0, "ground", None, "Vehicle")
 
 # ---- beached boats on the harbour bed (lying on their sides; solid footprints)
-furn("Boat_Crabber", -35, 93.75, 22, 7.5, h=7, asset="Boat_Crabber", r_yaw=0, tag="Vehicle")     # P9: boat vs the north quay wall
+furn("Boat_Crabber", -35, 94.05, 22, 8.1, h=7, asset="Boat_Crabber", r_yaw=0, tag="Vehicle")     # P9: boat vs the north quay wall
 furn("Boat_Skiff", 8, 95.0, 14, 5.2, h=5, asset="Boat_Skiff", r_yaw=0, tag="Vehicle")
 furn("Boat_Dory", -74.5, 104.0, 4.2, 10, h=4.5, asset="Boat_Dory", r_yaw=90, tag="Vehicle")
 furn("Boat_Skiff2", 40, 116.0, 14, 5.2, h=5, asset="Boat_Skiff", r_yaw=180, tag="Vehicle")
@@ -278,8 +280,6 @@ part("Hall_Cold_W", (70, 26), (70, 46), h=14)
 # stall islands: two back-to-back stalls each (8 x 8); the 7-stud aisle between A and B is the hall pallet
 for nm, x, z in (("StallA", 20, 44), ("StallB", 35, 44), ("StallC", 20, 56), ("StallD", 35, 56)):
     furn(nm, x + 4, z + 4, 8, 8, h=8, asset="Hall_Stall", rot=0.0, tag="Furniture")
-furn("Hall_BayCrates", 74, 60, 8, 6, h=4, asset="Gear_PotsBoxes", tag="Furniture")
-furn("Hall_BayCrates2", 58, 62, 6, 6, h=4, asset="Gear_PotsBoxes", rot=0.0, r_yaw=90, tag="Furniture")
 m.labels += [(45, 20, "FISH MARKET HALL (clock over the quay door)", 11)]
 
 # ============================================================================= 3. THE LANES: cottages (6 designs), pub, chandlery, lofts
@@ -295,13 +295,14 @@ ct1("C_T0_W1", -46, 20); ct2("C_T0_W2", -86, 20, S="WWD"); ct3("C_T0_W3", -120, 
 ct1("C_T0_E1", 90, 20, chim="W"); ct5("C_T0_E2", 130, 20, S="DW"); ct3("C_T0_E3", 100, 52, S="WD")
 house("Chandlery", -46, 52, 20, 20, N="WD", S="DW", W="PP", E="PW", kit="stone", roof="pantile", chim="E", ceil=22.0, label="CHANDLERY")
 part("Chandlery_Div", (-46, 62), (-26, 62), doors=[0], h=14)
-house("NetLoft1", -86, 52, 20, 20, N="PP", S="DP", W="PP", E="PP", kit="shed", roof="shed", ceil=18.0, label="NET LOFT", h=18.0, tag="Shed")
-house("NetLoft2", -120, 52, 20, 20, N="PP", S="PD", W="PP", E="PP", kit="shed", roof="shed", ceil=18.0, label="NET LOFT", h=18.0, tag="Shed")
+house("NetLoft1", -86, 52, 20, 20, N="PP", S="DP", W="PP", E="PP", kit="shed", roof="shed", ceil=16.0, label="NET LOFT", h=16.0, tag="Shed")
+house("NetLoft2", -120, 52, 20, 20, N="PP", S="PD", W="PP", E="PP", kit="shed", roof="shed", ceil=16.0, label="NET LOFT", h=16.0, tag="Shed")
 
 # ---- T1 (Y 13.5): row N z -60..-40 facing the lane z -40..-28; yards z -28..-10
 ct1("C_T1_W1", -46, -60, S="DWW"); ct6("C_T1_W2", -86, -60, S="VDW"); ct3("C_T1_W3", -120, -60, S="WD"); ct1("C_T1_W4", -166, -60, chim="W")
-house("Pub", -2, -60, 30, 20, N="PPP", S="WVW", W="DW", E="PD", kit="stone", roof="slate", chim="N", ceil=22.0, label="THE ANCHOR", tag="Pub")
+house("Pub", -2, -60, 30, 20, N="PPP", S="WVW", W="WD", E="PD", kit="stone", roof="slate", chim="W", ceil=22.0, label="THE ANCHOR", tag="Pub")
 part("Pub_Snug", (18, -60), (18, -40), doors=[1], h=14)
+# pub interior: bar along the north wall of the bar room, settle tables, barrels in the yard
 ct1("C_T1_E2", 58, -60, S="WDW", chim="E"); ct4("C_T1_E3", 100, -60); ct3("C_T1_E4", 152, -60, S="DW")
 
 # ---- T2 (Y 19): row N z -140..-120 facing the lane z -120..-108; yards z -108..-90
@@ -311,7 +312,7 @@ ct1("C_T2_E1", -2, -140, S="WDW"); ct4("C_T2_E2", 48, -140, S="WDDW"); ct2("C_T2
 # ---- boat sheds (walk-through, doors at both ends) and lofts on the west quay
 house("BoatShed1", -122, 88, 20, 40, N="DD", S="DD", W="PPPP", E="PPPP", kit="shed", roof="shed", ceil=16.0, label="BOAT SHED", h=16.0, tag="Shed")
 house("BoatShed2", -152, 88, 20, 40, N="DD", S="DD", W="PPPP", E="PPPP", kit="shed", roof="shed", ceil=16.0, label="BOAT SHED", h=16.0, tag="Shed")
-house("NetLoft3", -182, 88, 20, 20, N="PP", S="PD", W="PP", E="PP", kit="shed", roof="shed", ceil=18.0, label="NET LOFT", h=18.0, tag="Shed")
+house("NetLoft3", -182, 88, 20, 20, N="PP", S="PD", W="PP", E="PP", kit="shed", roof="shed", ceil=16.0, label="NET LOFT", h=16.0, tag="Shed")
 house("Store", -182, 118, 20, 20, N="DP", S="PP", W="PP", E="PP", kit="shed", roof="shed", ceil=16.0, label="STORE", h=16.0, tag="Shed")
 
 # ---- lifeboat station (40 x 20) on the east quay; the doors face the harbour and the boat ramp
@@ -350,53 +351,19 @@ run("HeadlandWall", 112, 150, "x", "---")
 def prop_rect(name, cx, cz, w, d, h, asset, yaw=0.0, tag="Prop", solid=True, s=1.0):
     return furn(name, cx, cz, w, d, h=h, asset=asset, rot=0.0, r_yaw=yaw, tag=tag, solid=solid, s=s)
 
-# outhouses against the south yard walls, tubs/benches/bins on the street kerbs, lamp posts along the main street
-for i, (x, z, yaw) in enumerate([(-130, -15, 0), (-66, -15, 0), (82, -15, 0), (-130, -95, 0), (-62, -95, 0), (82, -95, 0), (110, -95, 0)]):
-    prop_rect(f"Outhouse{i}", x, z, 6, 6, 9, "Lane_Outhouse", yaw, "Prop")
-for i, z in enumerate((72, 32, -8, -48, -88, -128, -168)):
-    for j, x in enumerate((-14.8, -3.2)):
-        put("Lane_LampPost", x, z, 0 if j else 180, "ground", None, "Prop")
-        m.add(Circle(f"Lamp{i}{j}", "prop", x, z, 0.6, height=16, see=False))
-prop_rect("PhonePost", -14.4, -36, 3.6, 3.6, 9, "Lane_PhonePost", 90, "Prop")
-prop_rect("Bench1", -3.6, -22, 1.8, 5, 3, "Lane_BenchBin", 270, "Prop")
-prop_rect("Bench2", -14.4, 40, 1.8, 5, 3, "Lane_BenchBin", 90, "Prop")
-prop_rect("Bench3", -3.6, -100, 1.8, 5, 3, "Lane_BenchBin", 270, "Prop")
-prop_rect("Bench4", 30, 77.5, 5, 1.8, 3, "Lane_BenchBin", 180, "Prop")
-# washing lines (empty): a pair of poles, 12 apart, in selected yards (decor, thin)
-for i, (x, z, yaw) in enumerate([(-86, -16, 0), (-24, -16, 0), (104, -16, 0), (-100, -96, 0), (20, -96, 0), (66, -96, 0)]):
-    put("Lane_WashingPole", x, z, yaw, "ground", None, "Prop")
-# quay: crane, winch, net racks, pots and boxes, buoys, bollards
-prop_rect("Crane", 76, 77, 6, 6, 26, "Harbour_Crane", 180, "Prop")
-prop_rect("Winch", -77, 77, 4, 4, 5, "Slip_Winch", 180, "Prop")
-prop_rect("NetRack1", -100, 77, 8, 2, 5, "Net_Rack", 0, "Prop")
-prop_rect("NetRack2", -36, 77, 8, 2, 5, "Net_Rack", 0, "Prop")
-for i, (x, z, yaw) in enumerate([(-80, 71, 0), (-125, 74, 90), (-42, 74, 0), (-104, 100, 90), (-117, 130, 0), (-146, 130, 0)]):
-    prop_rect(f"Pots{i}", x, z, 4, 3, 4, "Gear_PotsBoxes", yaw, "Prop")
-for i, (x, z, yaw) in enumerate([(-24, 79, 0), (50, 79, 0), (-92.5, 79, 90), (96, 79, 0)]):
-    put("Gear_BuoyRope", x, z, yaw, "ground", None, "Prop")
-for x in range(-88, 66, 20):                           # bollards along the quay edge, skipping the openings
-    if -76 < x < -50 or 44 < x < 70: continue
-    put("Bollard", x, 80.2, 0, "ground", None, "Prop")
-for z in range(86, 122, 20):
-    put("Bollard", -90.2, z, 0, "ground", None, "Prop")
-# mooring blocks with chains lying on the mud; ropes from the trawler to the quay-wall rings
-put("Mooring_Chain", -14, 87.5, 0, "ground", None, "Prop"); put("Mooring_Chain", 30, 104, 90, "ground", None, "Prop")
-put("Rope_Mooring", -27, 83.0, 0, "abs", 0.0, "Prop"); put("Rope_Mooring", 13, 83.0, 0, "abs", 0.0, "Prop")
-put("Mooring_Chain", -76, 108, 90, "ground", None, "Prop"); put("Mooring_Chain", -4, 121.5, 0, "ground", None, "Prop")
-# weed along the foot of the quay walls and round the boats (deliberate rows)
-for x in range(-92, 66, 16):
-    if -76 < x < -50 or 14 < x < 70: continue
-    put("Weed_Patch", x + 8, 84.0, 0, "ground", None, "Decal")
-for i, (x, z) in enumerate([(-46, 100), (-30, 120), (8, 120), (28, 96), (56, 98), (-70, 120), (46, 118)]):
-    put("Weed_Patch", x, z, (i * 53) % 360, "ground", None, "Decal")
+# lane / quay set dressing (outhouses, benches, washing poles, crane, winch, racks, pots, buoys, bollards, chains, weed) is deliberately
+# NOT built (owner instruction: focus on the structures that form the layout). Only the two lamp posts that carry a light remain.
+for (x, z, yaw) in ((-3.2, 72.0, 180), (-3.2, -168.0, 180)):
+    put("Lane_LampPost", x, z, yaw, "ground", None, "Prop")
+    m.add(Circle(f"Lamp{z:.0f}", "prop", x, z, 0.6, height=16, see=False))
+# ropes from the trawler's port rail to the rings in the north quay wall
+put("Rope_Mooring", -17, 83.0, 0, "abs", 0.0, "Prop"); put("Rope_Mooring", 3, 83.0, 0, "abs", 0.0, "Prop")
 for i, (x, z, s) in enumerate([(-50, 90, 0.5), (-10, 98, 0.45), (22, 122, 0.55), (-66, 104, 0.5), (58, 90, 0.4)]):
     rock(f"BedRock{i}", x, z, r=2.0 * s * 2, h=3.5 * s * 2, asset="Rock_L", s=s, yaw=i * 70)
 
 # ---- rocks, gorse, trees: filler loops on the headland and the cliff tops, tree belts on the hill edge
 rock("HRock_A", 146, 128, 4.0, 7, s=0.7, yaw=20); rock("HRock_B", 146, 143, 4.0, 7, s=0.7, yaw=80)       # P12: 7-stud gap
 rock("HRock_C", 174, 126, 4.5, 8, s=0.8, yaw=140); rock("HRock_D", 126, 150.0, 3.2, 6, s=0.6, yaw=200)
-gorse("Gorse1", 122, 146); gorse("Gorse2", 132, 156); gorse("Gorse3", 152, 118); gorse("Gorse4", 166, 150); gorse("Gorse5", 172, 160)
-gorse("Gorse6", -136, 147); gorse("Gorse7", -112, 146); gorse("Gorse8", -170, 150)
 for i, (x, z, s) in enumerate([(-186, 20, 1.0), (-184, 60, 1.1), (-188, 100, 1.0), (-176, 146, 0.9), (-84, 148, 0.9), (60, 150, 0.8), (186, 40, 1.1), (184, 80, 1.0), (186, -40, 1.0), (-186, -60, 1.0), (-186, -130, 1.1), (186, -130, 1.0)]):
     rock(f"CliffRock{i}", x, z, 4.5 * s, 8 * s, s=s, yaw=i * 47)
 
@@ -479,7 +446,7 @@ for x, z, n in [(-9, 76, "storm-drain grate at the foot of the main street"), (4
                 (-97, 100, "drain grate on the west quay lane")]:
     m.mk("HatchSpawn", x, z, 0, n, Pad="6x6")
 for x, z, f, n in [(75, 27.5, 0, "market hall cold store, north wall"), (55, 27.5, 0, "market hall auction office, north wall"),
-                   (6, -58.5, 0, "the Anchor bar room, north wall"), (100, 103.5, 0, "lifeboat station, north wall"),
+                   (26.6, -56, 90, "the Anchor snug, east wall"), (100, 103.5, 0, "lifeboat station, north wall"),
                    (-41, 53.5, 0, "chandlery stock room, north wall"), (68.5, 30, 90, "market hall ice room, east wall")]:
     m.mk("Locker", x, z, f, n)
 for x, z, n in [(62, 64, "market hall loading bay"), (23, -57, "the Anchor snug"), (-112, 125, "boat shed 1"),
@@ -501,13 +468,13 @@ m.loops = [
     ("L7 T1 west yards", "medium", [(-140, -32), (-52, -32), (-52, -8), (-140, -8)], "Gateways P7 and low wall V9; altar A4; stub wall and tall south wall."),
     ("L8 T1 east yards", "medium", [(44, -32), (180, -32), (180, -8), (44, -8)], "Gateway P8, gate runs and alleys, altar A6, obelisk O7."),
     ("L9 T2 east yards", "medium", [(-4, -112), (170, -112), (170, -88), (-4, -88)], "Gate runs with open alley modules; altars A10, A11 and A14."),
-    ("L10 Chandlery + lofts", "medium", [(-126, 48), (-24, 48), (-24, 76), (-126, 76)], "Chandlery door P6, net loft doors P11, nets and pots on the quay lane."),
-    ("L11 Slipway + crabber", "medium", [(-96, 82), (-20, 82), (-20, 100), (-96, 100)], "Beached crabber against the quay wall (P9), slipway, bollards and the winch."),
-    ("L12 Market apron", "medium", [(30, 66), (100, 66), (100, 84), (30, 84)], "Low quay wall V5, crane and the loading bay door."),
-    ("L13 Headland rocks", "medium", [(110, 120), (180, 120), (180, 162), (110, 162)], "Rock-to-rock pallet P12, low stone wall and gorse. Altars A15, A16."),
+    ("L10 Chandlery + lofts", "medium", [(-126, 48), (-24, 48), (-24, 76), (-126, 76)], "Chandlery door P6 and net loft doors P11 on the quay lane."),
+    ("L11 Slipway + crabber", "medium", [(-96, 82), (-20, 82), (-20, 100), (-96, 100)], "Beached crabber against the quay wall (P9) and the slipway."),
+    ("L12 Market apron", "medium", [(30, 66), (100, 66), (100, 84), (30, 84)], "Low quay wall V5 and the loading bay door."),
+    ("L13 Headland rocks", "medium", [(110, 120), (180, 120), (180, 162), (110, 162)], "Rock-to-rock pallet P12 and a low stone wall. Altars A15, A16."),
     ("L14 T0 cottage rows", "weak", [(-130, 18), (-20, 18), (-20, 44), (-130, 44)], "Cottage doors and vault V7; short alleys."),
     ("L15 Top terrace / gate", "weak", [(-90, -190), (60, -190), (60, -166), (-90, -166)], "Open top of the main street, G1 gate flank walls, altars A12 and A13."),
-    ("L16 Lookout path", "weak", [(150, 160), (186, 160), (186, 190), (150, 190)], "Path to the coastguard lookout; gorse only."),
+    ("L16 Lookout path", "weak", [(150, 160), (186, 160), (186, 190), (150, 190)], "Path to the coastguard lookout; open grass and rocks."),
 ]
 m.dead = [
     ("D1 harbour bed (intended dead zone)", [(-92, 98), (-64, 98), (-64, 124), (-92, 124)], "Open mud between the walls."),
@@ -534,7 +501,7 @@ m.rules = {"counts": {"Obelisk": (7, 7), "Altar": (14, 16), "Pallet": (12, 14), 
 m.notes = [("LIGHT (all dim)", ["4-6 warm cottage windows only", "The Anchor: sign lamp + one lamp in the bar", "Guttering lamp on the quay at the foot of the street",
                                  "Lighthouse: weak narrow beam sweeping out to sea (never floods the village)", "Obelisks: faint violet leaks in nearby cracks",
                                  "Dark red veins near altars A1, A5, A9, A14 only"]),
-           ("SOUND ANCHORS", ["Snd_Waves (sea wall, harbour mouth)", "Snd_Wind (hill, headland)", "Snd_Gulls_Distant (cliffs)", "Snd_Rigging (trawler, crane)",
+           ("SOUND ANCHORS", ["Snd_Waves (sea wall, harbour mouth)", "Snd_Wind (hill, headland)", "Snd_Gulls_Distant (cliffs)", "Snd_Rigging (trawler)",
                               "Snd_PubSign (the Anchor)", "Snd_Lighthouse (the point)"]),
            ("TILE BALANCE", ["Strong 6 / Medium 7 / Weak 3 / Dead 2 + bed", "Strong tiles are never adjacent (see PLAN.md)"])]
 
@@ -661,11 +628,11 @@ the gate. **The Anchor** (x -2..28, z -60..-40) is the shack tile: bar window V3
 a barrel yard that holds obelisk O4.
 
 **E. Boat Sheds and Net Lofts.** Two 40-long tarred sheds with doors at both ends (P4, P5) on the far (west) quay,
-three net lofts and a store, the winch at the head of the slipway, nets, pots and bollards on the quay.
+three net lofts and a store, the slipway at the head of the quay.
 
 **F. Lifeboat Station and Headland.** A stone station with open bay doors (P10) on the east quay, its ramp running down
 into the harbour; the headland path climbs to the coastguard lookout; the lighthouse stands on the point south of the
-map. Rocks and gorse (P12) make filler loops. Exit gate G2 at the east edge of the path.
+map. Rocks (P12) and a low stone wall make filler loops. Exit gate G2 at the east edge of the path.
 
 **G. Hatch area.** Five candidate pads: the drain at the foot of the main street, the cellar trapdoor in the Anchor's
 yard, the sluice cover under the trawler breach, a drain on the upper lane, a drain on the west quay.
@@ -720,9 +687,16 @@ Generated by `make_plan.py` from the same data as the plan.
 """
     OUT.joinpath("AUDIT.md").write_text(audit)
 
+_FINAL = False
+def finalize():
+    """add the derived terrain pieces (material polygons, flat pads under altars / gates / obelisks / hatches); idempotent"""
+    global _FINAL
+    if _FINAL: return
+    _FINAL = True
+    build_materials(); auto_altar_pads(); auto_pads()
+
 if __name__ == "__main__":
-    build_materials()
-    auto_altar_pads(); auto_pads()
+    finalize()
     out, fails, counts = m.checks()
     for l in out: print(l)
     m.svg(OUT / "layout_plan.svg", LEGEND_EXTRA)

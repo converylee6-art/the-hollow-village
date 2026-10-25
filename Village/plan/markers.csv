@@ -53,7 +53,7 @@ HatchSpawn,30,-114,0,"fwd=0.0,0,-1.0;Pad=6x6;note=storm-drain grate on the upper
 HatchSpawn,-97,100,0,"fwd=0.0,0,-1.0;Pad=6x6;note=drain grate on the west quay lane"
 Locker,75,27.5,0,"fwd=0.0,0,-1.0;note=market hall cold store; north wall"
 Locker,55,27.5,0,"fwd=0.0,0,-1.0;note=market hall auction office; north wall"
-Locker,6,-58.5,0,"fwd=0.0,0,-1.0;note=the Anchor bar room; north wall"
+Locker,26.6,-56,90,"fwd=1.0,0,-0.0;note=the Anchor snug; east wall"
 Locker,100,103.5,0,"fwd=0.0,0,-1.0;note=lifeboat station; north wall"
 Locker,-41,53.5,0,"fwd=0.0,0,-1.0;note=chandlery stock room; north wall"
 Locker,68.5,30,90,"fwd=1.0,0,-0.0;note=market hall ice room; east wall"
